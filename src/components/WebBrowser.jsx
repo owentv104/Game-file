@@ -52,6 +52,7 @@ export function WebBrowser() {
   const [history, setHistory] = useState([DEFAULT_HOME]);
   const [historyIndex, setHistoryIndex] = useState(0);
   const [addressInput, setAddressInput] = useState(DEFAULT_HOME);
+  const [proxyAvailable, setProxyAvailable] = useState(true);
   const [proxyMode, setProxyMode] = useState(true);
   const [reloadNonce, setReloadNonce] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -70,6 +71,27 @@ export function WebBrowser() {
   });
 
   const currentUrl = history[historyIndex] || DEFAULT_HOME;
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('./api/health')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && (!data || !data.ok)) {
+          setProxyAvailable(false);
+          setProxyMode(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setProxyAvailable(false);
+          setProxyMode(false);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     const handleMessage = (event) => {
@@ -176,13 +198,15 @@ export function WebBrowser() {
     }
   };
 
-  const frameSrc = proxyMode
-    ? `/api/proxy?url=${encodeURIComponent(currentUrl)}`
-    : currentUrl;
+  const frameSrc =
+    proxyAvailable && proxyMode
+      ? `./api/proxy?url=${encodeURIComponent(currentUrl)}`
+      : currentUrl;
 
-  const sandboxPolicy = proxyMode
-    ? 'allow-scripts allow-forms allow-popups'
-    : 'allow-scripts allow-same-origin allow-forms allow-popups';
+  const sandboxPolicy =
+    proxyAvailable && proxyMode
+      ? 'allow-scripts allow-forms allow-popups'
+      : 'allow-scripts allow-same-origin allow-forms allow-popups';
 
   const isBookmarked = bookmarks.some((b) => b.url === currentUrl);
 
@@ -272,23 +296,25 @@ export function WebBrowser() {
           </form>
 
           <div className="flex items-center gap-1.5 shrink-0">
-            <button
-              type="button"
-              onClick={() => setProxyMode((p) => !p)}
-              title="Toggle server proxy for sites that restrict iframe embedding"
-              className={`inline-flex h-10 items-center gap-1.5 rounded-lg border px-3 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
-                proxyMode
-                  ? 'border-[#10B981]/50 bg-[#10B981]/15 text-[#34D399]'
-                  : 'border-[#243047] bg-[#0B111E] text-[#CBD5E1] hover:border-[#475569]'
-              }`}
-            >
-              {proxyMode ? (
-                <Shield className="h-3.5 w-3.5" aria-hidden="true" />
-              ) : (
-                <Globe className="h-3.5 w-3.5" aria-hidden="true" />
-              )}
-              {proxyMode ? 'Proxy Mode' : 'Direct Mode'}
-            </button>
+            {proxyAvailable && (
+              <button
+                type="button"
+                onClick={() => setProxyMode((p) => !p)}
+                title="Toggle server proxy for sites that restrict iframe embedding"
+                className={`inline-flex h-10 items-center gap-1.5 rounded-lg border px-3 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
+                  proxyMode
+                    ? 'border-[#10B981]/50 bg-[#10B981]/15 text-[#34D399]'
+                    : 'border-[#243047] bg-[#0B111E] text-[#CBD5E1] hover:border-[#475569]'
+                }`}
+              >
+                {proxyMode ? (
+                  <Shield className="h-3.5 w-3.5" aria-hidden="true" />
+                ) : (
+                  <Globe className="h-3.5 w-3.5" aria-hidden="true" />
+                )}
+                {proxyMode ? 'Proxy Mode' : 'Direct Mode'}
+              </button>
+            )}
 
             <button
               type="button"

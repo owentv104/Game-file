@@ -5,9 +5,9 @@
     "category": "Sports",
     "description": "Playable 4-quarter college football title game with passing routes, sweeps, and field goals.",
     "controls": "Click Pass / Arrows Run",
-    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "coverImage": "./src/assets/images/cover_cfb27_1796269874975.jpg",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+National+Championship&variant=cfb-27-natty&speed=1.15&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"CFB 27: National Championship\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+National+Championship&variant=cfb-27-natty&speed=1.15&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"CFB 27: National Championship\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "retro-gridiron-classic",
@@ -15,9 +15,9 @@
     "category": "Sports",
     "description": "Retro Bowl style 2D arcade football—aim spiral throws and juke defenders for touchdowns.",
     "controls": "Click Pass / Arrows Run",
-    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "coverImage": "./src/assets/images/cover_retro_bowl_1796269873614.jpg",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Gridiron+Bowl&variant=retro-gridiron-classic&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Gridiron Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=Retro+Gridiron+Bowl&variant=retro-gridiron-classic&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Gridiron Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-dynasty-app",
@@ -25,7 +25,7 @@
     "category": "Sports",
     "description": "College Football 27 dynasty tracker and companion app for rosters, schedules, and bowl standings.",
     "controls": "Mouse / Touch",
-    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "coverImage": "./src/assets/images/cover_cfb27_1796269874975.jpg",
     "accentColor": "#F59E0B",
     "iframe": "<iframe src=\"https://simpledynastyoverview.pages.dev/\" title=\"CFB 27 Dynasty Overview\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -35,7 +35,7 @@
     "category": "Sports",
     "description": "College football dynasty management and playbook simulator built on Base44.",
     "controls": "Mouse / Touch",
-    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "coverImage": "./src/assets/images/cover_cfb27_1796269874975.jpg",
     "accentColor": "#10B981",
     "iframe": "<iframe src=\"https://dynasty-gridiron-playbook.base44.app/\" title=\"Dynasty Gridiron (Base44)\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -45,7 +45,7 @@
     "category": "Sports",
     "description": "Official browser edition of New Star Games retro arcade football management and passing.",
     "controls": "Mouse / Drag to Throw",
-    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "coverImage": "./src/assets/images/cover_retro_bowl_1796269873614.jpg",
     "accentColor": "#F59E0B",
     "iframe": "<iframe src=\"https://poki.com/en/g/retro-bowl\" title=\"Retro Bowl (Poki)\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -55,7 +55,7 @@
     "category": "Sports",
     "description": "Manage your franchise roster and throw clutch touchdowns in the classic web port.",
     "controls": "Mouse / Drag to Throw",
-    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "coverImage": "./src/assets/images/cover_retro_bowl_1796269873614.jpg",
     "accentColor": "#38BDF8",
     "iframe": "<iframe src=\"https://www.kongregate.com/games/newstargames/retro-bowl\" title=\"Retro Bowl (Kongregate)\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -65,7 +65,7 @@
     "category": "Multiplayer",
     "description": "Popular Chromebook voxel sandbox with parkour, bedwars, survival, and creative lobbies.",
     "controls": "WASD + Mouse",
-    "coverImage": "/src/assets/images/cover_bloxd_io_1796269874673.jpg",
+    "coverImage": "./src/assets/images/cover_bloxd_io_1796269874673.jpg",
     "accentColor": "#10B981",
     "iframe": "<iframe src=\"https://bloxd.io/\" title=\"Bloxd.io\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -75,7 +75,7 @@
     "category": "Racing",
     "description": "Endless procedural 3D scenic driving zen in the browser with custom weather and vehicles.",
     "controls": "WASD / Arrow Keys",
-    "coverImage": "/src/assets/images/cover_polytrack_1796269875208.jpg",
+    "coverImage": "./src/assets/images/cover_polytrack_1796269875208.jpg",
     "accentColor": "#38BDF8",
     "iframe": "<iframe src=\"https://slowroads.io/\" title=\"Slow Roads\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -85,7 +85,7 @@
     "category": "Racing",
     "description": "Low-poly high-speed time-trial stunt racer with loops, jumps, and track editor.",
     "controls": "WASD / Arrow Keys",
-    "coverImage": "/src/assets/images/cover_polytrack_1796269875208.jpg",
+    "coverImage": "./src/assets/images/cover_polytrack_1796269875208.jpg",
     "accentColor": "#F59E0B",
     "iframe": "<iframe src=\"https://kodub.itch.io/polytrack\" title=\"PolyTrack\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -347,7 +347,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Rose+Bowl+Classic&variant=cfb-27-rose-bowl&speed=1.05&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Rose Bowl Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+Rose+Bowl+Classic&variant=cfb-27-rose-bowl&speed=1.05&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Rose Bowl Classic\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-sec-showdown",
@@ -357,7 +357,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+SEC+Showdown&variant=cfb-27-sec-showdown&speed=1.2&size=0&color=%2338BDF8&mode=heisman&target=0\" title=\"CFB 27: SEC Showdown\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+SEC+Showdown&variant=cfb-27-sec-showdown&speed=1.2&size=0&color=%2338BDF8&mode=heisman&target=0\" title=\"CFB 27: SEC Showdown\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-snow-bowl",
@@ -367,7 +367,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#94A3B8",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Big+Ten+Snow+Bowl&variant=cfb-27-snow-bowl&speed=1.05&size=0&color=%2394A3B8&mode=snow&target=0\" title=\"CFB 27: Big Ten Snow Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+Big+Ten+Snow+Bowl&variant=cfb-27-snow-bowl&speed=1.05&size=0&color=%2394A3B8&mode=snow&target=0\" title=\"CFB 27: Big Ten Snow Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "retro-bowl-2min",
@@ -377,7 +377,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+2-Minute+Blitz&variant=retro-bowl-2min&speed=1.1&size=0&color=%23EA580C&mode=blitz&target=0\" title=\"Retro Bowl: 2-Minute Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=Retro+Bowl%3A+2-Minute+Blitz&variant=retro-bowl-2min&speed=1.1&size=0&color=%23EA580C&mode=blitz&target=0\" title=\"Retro Bowl: 2-Minute Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-heisman",
@@ -387,7 +387,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Heisman+Mode&variant=cfb-27-heisman&speed=1.3&size=0&color=%23A855F7&mode=heisman&target=0\" title=\"CFB 27: Heisman Mode\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+Heisman+Mode&variant=cfb-27-heisman&speed=1.3&size=0&color=%23A855F7&mode=heisman&target=0\" title=\"CFB 27: Heisman Mode\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-red-river",
@@ -397,7 +397,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Red+River+Rivalry&variant=cfb-27-red-river&speed=1&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Red River Rivalry\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+Red+River+Rivalry&variant=cfb-27-red-river&speed=1&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Red River Rivalry\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "retro-bowl-rookie",
@@ -407,7 +407,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+Rookie+Camp&variant=retro-bowl-rookie&speed=0.85&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Bowl: Rookie Camp\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=Retro+Bowl%3A+Rookie+Camp&variant=retro-bowl-rookie&speed=0.85&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Bowl: Rookie Camp\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cfb-27-sugar-bowl",
@@ -417,7 +417,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Sugar+Bowl+Playoff&variant=cfb-27-sugar-bowl&speed=1.25&size=0&color=%23F59E0B&mode=heisman&target=0\" title=\"CFB 27: Sugar Bowl Playoff\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=CFB+27%3A+Sugar+Bowl+Playoff&variant=cfb-27-sugar-bowl&speed=1.25&size=0&color=%23F59E0B&mode=heisman&target=0\" title=\"CFB 27: Sugar Bowl Playoff\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "retro-bowl-overtime",
@@ -427,7 +427,7 @@
     "controls": "Click Pass / Arrows Run",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+Blizzard+Final&variant=retro-bowl-overtime&speed=1.2&size=0&color=%2338BDF8&mode=snow&target=0\" title=\"Retro Bowl: Blizzard Final\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=football&title=Retro+Bowl%3A+Blizzard+Final&variant=retro-bowl-overtime&speed=1.2&size=0&color=%2338BDF8&mode=snow&target=0\" title=\"Retro Bowl: Blizzard Final\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "football-bros",
@@ -445,7 +445,7 @@
     "category": "Racing",
     "description": "Drift around tight corners, grab power-ups, and race friends in chaotic arcade kart battles.",
     "controls": "WASD / Arrows + Space",
-    "coverImage": "/src/assets/images/cover_kart_bros_1796269875757.jpg",
+    "coverImage": "./src/assets/images/cover_kart_bros_1796269875757.jpg",
     "accentColor": "#F59E0B",
     "iframe": "<iframe src=\"https://kartbros.io/\" title=\"Kart Bros\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -455,7 +455,7 @@
     "category": "Multiplayer",
     "description": "Physics-based multiplayer arena game where you push rivals off custom obstacle maps.",
     "controls": "Arrow Keys + X",
-    "coverImage": "/src/assets/images/cover_bonk_io_1796269876168.jpg",
+    "coverImage": "./src/assets/images/cover_bonk_io_1796269876168.jpg",
     "accentColor": "#38BDF8",
     "iframe": "<iframe src=\"https://bonk.io/\" title=\"Bonk.io\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -495,7 +495,7 @@
     "category": "Racing",
     "description": "3D multiplayer kart combat arena packed with rockets, mines, and rapid-fire power-ups.",
     "controls": "WASD / Arrows + Space",
-    "coverImage": "/src/assets/images/cover_kart_bros_1796269875757.jpg",
+    "coverImage": "./src/assets/images/cover_kart_bros_1796269875757.jpg",
     "accentColor": "#EF4444",
     "iframe": "<iframe src=\"https://smashkarts.io/\" title=\"Smash Karts\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -665,7 +665,7 @@
     "category": "Puzzle",
     "description": "Rotate the central hexagon to catch falling colored bars and match three or more of the same hue.",
     "controls": "Left & Right Arrows",
-    "coverImage": "/src/assets/images/cover_hextris_1796268904211.jpg",
+    "coverImage": "./src/assets/images/cover_hextris_1796268904211.jpg",
     "accentColor": "#38BDF8",
     "iframe": "<iframe src=\"https://hextris.github.io/hextris/\" title=\"Hextris\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -675,7 +675,7 @@
     "category": "Maze",
     "description": "Guide a metallic sphere through multi-level 3D isometric labyrinth corridors to reach the exit.",
     "controls": "Arrow Keys / WASD",
-    "coverImage": "/src/assets/images/cover_maze_1796268905440.jpg",
+    "coverImage": "./src/assets/images/cover_maze_1796268905440.jpg",
     "accentColor": "#F59E0B",
     "iframe": "<iframe src=\"https://wwwtyro.github.io/Astray/\" title=\"Astray Labyrinth\" allowfullscreen loading=\"lazy\"></iframe>"
   },
@@ -695,9 +695,9 @@
     "category": "Arcade",
     "description": "Classic 20x20 grid serpent arcade challenge.",
     "controls": "Arrows / WASD / D-Pad",
-    "coverImage": "/src/assets/images/cover_snake_1796268905922.jpg",
+    "coverImage": "./src/assets/images/cover_snake_1796268905922.jpg",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Emerald+Snake&variant=emerald-snake&speed=1&size=20&color=%2310B981&mode=walls&target=0\" title=\"Emerald Snake\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Emerald+Snake&variant=emerald-snake&speed=1&size=20&color=%2310B981&mode=walls&target=0\" title=\"Emerald Snake\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "warp-viper",
@@ -707,7 +707,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Warp+Viper&variant=warp-viper&speed=1.1&size=20&color=%2338BDF8&mode=wrap&target=0\" title=\"Warp Viper\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Warp+Viper&variant=warp-viper&speed=1.1&size=20&color=%2338BDF8&mode=wrap&target=0\" title=\"Warp Viper\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-cobra",
@@ -717,7 +717,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Hyper+Cobra&variant=hyper-cobra&speed=1.5&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Hyper Cobra\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Hyper+Cobra&variant=hyper-cobra&speed=1.5&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Hyper Cobra\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "bunker-python",
@@ -727,7 +727,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Bunker+Python&variant=bunker-python&speed=1&size=20&color=%23EA580C&mode=obstacles&target=0\" title=\"Bunker Python\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Bunker+Python&variant=bunker-python&speed=1&size=20&color=%23EA580C&mode=obstacles&target=0\" title=\"Bunker Python\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "micro-mamba",
@@ -737,7 +737,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Micro+Mamba&variant=micro-mamba&speed=1&size=14&color=%2310B981&mode=walls&target=0\" title=\"Micro Mamba\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Micro+Mamba&variant=micro-mamba&speed=1&size=14&color=%2310B981&mode=walls&target=0\" title=\"Micro Mamba\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "mega-anaconda",
@@ -747,7 +747,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Mega+Anaconda&variant=mega-anaconda&speed=1.2&size=26&color=%23A855F7&mode=walls&target=0\" title=\"Mega Anaconda\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Mega+Anaconda&variant=mega-anaconda&speed=1.2&size=26&color=%23A855F7&mode=walls&target=0\" title=\"Mega Anaconda\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "portal-serpent",
@@ -757,7 +757,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Portal+Serpent&variant=portal-serpent&speed=1.4&size=18&color=%2338BDF8&mode=wrap&target=0\" title=\"Portal Serpent\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Portal+Serpent&variant=portal-serpent&speed=1.4&size=18&color=%2338BDF8&mode=wrap&target=0\" title=\"Portal Serpent\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "vault-adder",
@@ -767,7 +767,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Vault+Adder&variant=vault-adder&speed=1.35&size=22&color=%23EF4444&mode=obstacles&target=0\" title=\"Vault Adder\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Vault+Adder&variant=vault-adder&speed=1.35&size=22&color=%23EF4444&mode=obstacles&target=0\" title=\"Vault Adder\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chill-worm",
@@ -777,7 +777,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Chill+Worm&variant=chill-worm&speed=0.8&size=22&color=%2310B981&mode=wrap&target=0\" title=\"Chill Worm\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Chill+Worm&variant=chill-worm&speed=0.8&size=22&color=%2310B981&mode=wrap&target=0\" title=\"Chill Worm\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "blitz-taipan",
@@ -787,7 +787,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Blitz+Taipan&variant=blitz-taipan&speed=1.75&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Blitz Taipan\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Blitz+Taipan&variant=blitz-taipan&speed=1.75&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Blitz Taipan\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "fortress-boa",
@@ -797,7 +797,7 @@
     "controls": "Arrows / WASD / D-Pad",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Fortress+Boa&variant=fortress-boa&speed=1.1&size=16&color=%2338BDF8&mode=obstacles&target=0\" title=\"Fortress Boa\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=snake&title=Fortress+Boa&variant=fortress-boa&speed=1.1&size=16&color=%2338BDF8&mode=obstacles&target=0\" title=\"Fortress Boa\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "2048",
@@ -805,9 +805,9 @@
     "category": "Puzzle",
     "description": "Slide numbered tiles across the 4x4 grid to reach 2048.",
     "controls": "Arrows / WASD / Swipe",
-    "coverImage": "/src/assets/images/cover_2048_1796268905303.jpg",
+    "coverImage": "./src/assets/images/cover_2048_1796268905303.jpg",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=2048&variant=2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"2048\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=2048&variant=2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"2048\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "2048-blitz-3x3",
@@ -817,7 +817,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=1024+Mini+Grid&variant=2048-blitz-3x3&speed=1&size=3&color=%2338BDF8&mode=classic&target=512\" title=\"1024 Mini Grid\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=1024+Mini+Grid&variant=2048-blitz-3x3&speed=1&size=3&color=%2338BDF8&mode=classic&target=512\" title=\"1024 Mini Grid\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "4096-colossus",
@@ -827,7 +827,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=4096+Colossus&variant=4096-colossus&speed=1&size=5&color=%23A855F7&mode=classic&target=4096\" title=\"4096 Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=4096+Colossus&variant=4096-colossus&speed=1&size=5&color=%23A855F7&mode=classic&target=4096\" title=\"4096 Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "double-drop-2048",
@@ -837,7 +837,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Double+Drop+2048&variant=double-drop-2048&speed=1&size=5&color=%23EA580C&mode=double-spawn&target=2048\" title=\"Double Drop 2048\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Double+Drop+2048&variant=double-drop-2048&speed=1&size=5&color=%23EA580C&mode=double-spawn&target=2048\" title=\"Double Drop 2048\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sprint-1024",
@@ -847,7 +847,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Sprint+1024&variant=sprint-1024&speed=1&size=4&color=%2310B981&mode=classic&target=1024\" title=\"Sprint 1024\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Sprint+1024&variant=sprint-1024&speed=1&size=4&color=%2310B981&mode=classic&target=1024\" title=\"Sprint 1024\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "titan-8192",
@@ -857,7 +857,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Titan+4096&variant=titan-8192&speed=1&size=5&color=%23F59E0B&mode=classic&target=4096\" title=\"Titan 4096\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Titan+4096&variant=titan-8192&speed=1&size=5&color=%23F59E0B&mode=classic&target=4096\" title=\"Titan 4096\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pocket-256",
@@ -867,7 +867,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Pocket+256&variant=pocket-256&speed=1&size=3&color=%2338BDF8&mode=classic&target=256\" title=\"Pocket 256\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Pocket+256&variant=pocket-256&speed=1&size=3&color=%2338BDF8&mode=classic&target=256\" title=\"Pocket 256\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chaos-merge",
@@ -877,7 +877,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Chaos+Merge&variant=chaos-merge&speed=1&size=4&color=%23EF4444&mode=double-spawn&target=1024\" title=\"Chaos Merge\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Chaos+Merge&variant=chaos-merge&speed=1&size=4&color=%23EF4444&mode=double-spawn&target=1024\" title=\"Chaos Merge\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "grand-matrix",
@@ -887,7 +887,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Grand+Matrix+6x6&variant=grand-matrix&speed=1&size=6&color=%2310B981&mode=classic&target=4096\" title=\"Grand Matrix 6x6\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Grand+Matrix+6x6&variant=grand-matrix&speed=1&size=6&color=%2310B981&mode=classic&target=4096\" title=\"Grand Matrix 6x6\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "amber-stack-2048",
@@ -897,7 +897,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Amber+Stack+2048&variant=amber-stack-2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"Amber Stack 2048\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Amber+Stack+2048&variant=amber-stack-2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"Amber Stack 2048\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "twin-grid-5x5",
@@ -907,7 +907,7 @@
     "controls": "Arrows / WASD / Swipe",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Twin+Grid+5x5&variant=twin-grid-5x5&speed=1&size=5&color=%2338BDF8&mode=double-spawn&target=4096\" title=\"Twin Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=puzzle2048&title=Twin+Grid+5x5&variant=twin-grid-5x5&speed=1&size=5&color=%2338BDF8&mode=double-spawn&target=4096\" title=\"Twin Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "geometric-breaker",
@@ -915,9 +915,9 @@
     "category": "Arcade",
     "description": "Deflect the energy sphere to shatter rows of bricks.",
     "controls": "Mouse / Touch / A & D",
-    "coverImage": "/src/assets/images/cover_breaker_1796268905383.jpg",
+    "coverImage": "./src/assets/images/cover_breaker_1796268905383.jpg",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Geometric+Breaker&variant=geometric-breaker&speed=1&size=5&color=%23EA580C&mode=classic&target=0\" title=\"Geometric Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Geometric+Breaker&variant=geometric-breaker&speed=1&size=5&color=%23EA580C&mode=classic&target=0\" title=\"Geometric Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-paddle",
@@ -927,7 +927,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Hyper+Breaker&variant=hyper-paddle&speed=1.4&size=5&color=%23F59E0B&mode=classic&target=0\" title=\"Hyper Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Hyper+Breaker&variant=hyper-paddle&speed=1.4&size=5&color=%23F59E0B&mode=classic&target=0\" title=\"Hyper Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "razor-paddle",
@@ -937,7 +937,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Razor+Paddle&variant=razor-paddle&speed=1.15&size=5&color=%23EF4444&mode=narrow&target=0\" title=\"Razor Paddle\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Razor+Paddle&variant=razor-paddle&speed=1.15&size=5&color=%23EF4444&mode=narrow&target=0\" title=\"Razor Paddle\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "iron-wall-breaker",
@@ -947,7 +947,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Iron+Wall+Breaker&variant=iron-wall-breaker&speed=1.05&size=6&color=%2338BDF8&mode=armored&target=0\" title=\"Iron Wall Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Iron+Wall+Breaker&variant=iron-wall-breaker&speed=1.05&size=6&color=%2338BDF8&mode=armored&target=0\" title=\"Iron Wall Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "wide-shield-break",
@@ -957,7 +957,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Wide+Shield+Breaker&variant=wide-shield-break&speed=1.1&size=6&color=%2310B981&mode=wide&target=0\" title=\"Wide Shield Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Wide+Shield+Breaker&variant=wide-shield-break&speed=1.1&size=6&color=%2310B981&mode=wide&target=0\" title=\"Wide Shield Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-ricochet",
@@ -967,7 +967,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Turbo+Ricochet&variant=turbo-ricochet&speed=1.6&size=4&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Ricochet\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Turbo+Ricochet&variant=turbo-ricochet&speed=1.6&size=4&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Ricochet\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "citadel-smash",
@@ -977,7 +977,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Citadel+Smash&variant=citadel-smash&speed=1.2&size=5&color=%23A855F7&mode=armored&target=0\" title=\"Citadel Smash\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Citadel+Smash&variant=citadel-smash&speed=1.2&size=5&color=%23A855F7&mode=armored&target=0\" title=\"Citadel Smash\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chill-bricks",
@@ -987,7 +987,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Chill+Bricks&variant=chill-bricks&speed=0.85&size=4&color=%2338BDF8&mode=wide&target=0\" title=\"Chill Bricks\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Chill+Bricks&variant=chill-bricks&speed=0.85&size=4&color=%2338BDF8&mode=wide&target=0\" title=\"Chill Bricks\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "tower-demolition",
@@ -997,7 +997,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Tower+Demolition&variant=tower-demolition&speed=1.1&size=7&color=%23EA580C&mode=classic&target=0\" title=\"Tower Demolition\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Tower+Demolition&variant=tower-demolition&speed=1.1&size=7&color=%23EA580C&mode=classic&target=0\" title=\"Tower Demolition\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "laser-bounce",
@@ -1007,7 +1007,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Laser+Bounce&variant=laser-bounce&speed=1.35&size=5&color=%2310B981&mode=narrow&target=0\" title=\"Laser Bounce\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Laser+Bounce&variant=laser-bounce&speed=1.35&size=5&color=%2310B981&mode=narrow&target=0\" title=\"Laser Bounce\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "fortified-grid",
@@ -1017,7 +1017,7 @@
     "controls": "Mouse / Touch / A & D",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Fortified+Grid&variant=fortified-grid&speed=1.3&size=6&color=%23F59E0B&mode=armored&target=0\" title=\"Fortified Grid\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=breaker&title=Fortified+Grid&variant=fortified-grid&speed=1.3&size=6&color=%23F59E0B&mode=armored&target=0\" title=\"Fortified Grid\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "minesweeper",
@@ -1027,7 +1027,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Minesweeper&variant=minesweeper&speed=1&size=9&color=%23F59E0B&mode=normal&target=10\" title=\"Minesweeper\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Minesweeper&variant=minesweeper&speed=1&size=9&color=%23F59E0B&mode=normal&target=10\" title=\"Minesweeper\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "minefield-rookie",
@@ -1037,7 +1037,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Minefield+8x8&variant=minefield-rookie&speed=1&size=8&color=%2310B981&mode=normal&target=8\" title=\"Minefield 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Minefield+8x8&variant=minefield-rookie&speed=1&size=8&color=%2310B981&mode=normal&target=8\" title=\"Minefield 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "minefield-pro",
@@ -1047,7 +1047,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Tactical+Sweep+11x11&variant=minefield-pro&speed=1&size=11&color=%2338BDF8&mode=normal&target=20\" title=\"Tactical Sweep 11x11\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Tactical+Sweep+11x11&variant=minefield-pro&speed=1&size=11&color=%2338BDF8&mode=normal&target=20\" title=\"Tactical Sweep 11x11\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "danger-zone-9x9",
@@ -1057,7 +1057,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Danger+Zone+9x9&variant=danger-zone-9x9&speed=1&size=9&color=%23EF4444&mode=normal&target=16\" title=\"Danger Zone 9x9\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Danger+Zone+9x9&variant=danger-zone-9x9&speed=1&size=9&color=%23EF4444&mode=normal&target=16\" title=\"Danger Zone 9x9\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sector-12",
@@ -1067,7 +1067,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Sector+12x12&variant=sector-12&speed=1&size=12&color=%23A855F7&mode=normal&target=24\" title=\"Sector 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Sector+12x12&variant=sector-12&speed=1&size=12&color=%23A855F7&mode=normal&target=24\" title=\"Sector 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "mini-sweep-7",
@@ -1077,7 +1077,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Quick+Sweep+7x7&variant=mini-sweep-7&speed=1&size=7&color=%2310B981&mode=normal&target=7\" title=\"Quick Sweep 7x7\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Quick+Sweep+7x7&variant=mini-sweep-7&speed=1&size=7&color=%2310B981&mode=normal&target=7\" title=\"Quick Sweep 7x7\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "omega-grid-13",
@@ -1087,7 +1087,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Omega+Grid+13x13&variant=omega-grid-13&speed=1&size=13&color=%23F59E0B&mode=normal&target=30\" title=\"Omega Grid 13x13\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Omega+Grid+13x13&variant=omega-grid-13&speed=1&size=13&color=%23F59E0B&mode=normal&target=30\" title=\"Omega Grid 13x13\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "iron-bunker-10",
@@ -1097,7 +1097,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Iron+Bunker+10x10&variant=iron-bunker-10&speed=1&size=10&color=%2338BDF8&mode=normal&target=15\" title=\"Iron Bunker 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Iron+Bunker+10x10&variant=iron-bunker-10&speed=1&size=10&color=%2338BDF8&mode=normal&target=15\" title=\"Iron Bunker 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "razor-sweep-10",
@@ -1107,7 +1107,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Razor+Sweep+10x10&variant=razor-sweep-10&speed=1&size=10&color=%23EA580C&mode=normal&target=22\" title=\"Razor Sweep 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Razor+Sweep+10x10&variant=razor-sweep-10&speed=1&size=10&color=%23EA580C&mode=normal&target=22\" title=\"Razor Sweep 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "radar-sweep-12",
@@ -1117,7 +1117,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Radar+Sweep+12x12&variant=radar-sweep-12&speed=1&size=12&color=%2310B981&mode=normal&target=18\" title=\"Radar Sweep 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Radar+Sweep+12x12&variant=radar-sweep-12&speed=1&size=12&color=%2310B981&mode=normal&target=18\" title=\"Radar Sweep 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "vault-sweep-8",
@@ -1127,7 +1127,7 @@
     "controls": "Left Reveal / Right Flag",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Vault+Sweep+8x8&variant=vault-sweep-8&speed=1&size=8&color=%23F59E0B&mode=normal&target=12\" title=\"Vault Sweep 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=minesweeper&title=Vault+Sweep+8x8&variant=vault-sweep-8&speed=1&size=8&color=%23F59E0B&mode=normal&target=12\" title=\"Vault Sweep 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "memory-match",
@@ -1137,7 +1137,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Signal+Match&variant=memory-match&speed=1&size=16&color=%2338BDF8&mode=normal&target=0\" title=\"Signal Match\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Signal+Match&variant=memory-match&speed=1&size=16&color=%2338BDF8&mode=normal&target=0\" title=\"Signal Match\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "quick-pairs-12",
@@ -1147,7 +1147,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Quick+Pairs+12&variant=quick-pairs-12&speed=1&size=12&color=%2310B981&mode=normal&target=0\" title=\"Quick Pairs 12\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Quick+Pairs+12&variant=quick-pairs-12&speed=1&size=12&color=%2310B981&mode=normal&target=0\" title=\"Quick Pairs 12\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "master-deck-24",
@@ -1157,7 +1157,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Master+Deck+24&variant=master-deck-24&speed=1&size=24&color=%23F59E0B&mode=normal&target=0\" title=\"Master Deck 24\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Master+Deck+24&variant=master-deck-24&speed=1&size=24&color=%23F59E0B&mode=normal&target=0\" title=\"Master Deck 24\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "glyph-flip-20",
@@ -1167,7 +1167,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Glyph+Flip+20&variant=glyph-flip-20&speed=1&size=20&color=%23A855F7&mode=normal&target=0\" title=\"Glyph Flip 20\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Glyph+Flip+20&variant=glyph-flip-20&speed=1&size=20&color=%23A855F7&mode=normal&target=0\" title=\"Glyph Flip 20\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "radar-pairs-16",
@@ -1177,7 +1177,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Radar+Pairs+16&variant=radar-pairs-16&speed=1&size=16&color=%23EA580C&mode=normal&target=0\" title=\"Radar Pairs 16\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Radar+Pairs+16&variant=radar-pairs-16&speed=1&size=16&color=%23EA580C&mode=normal&target=0\" title=\"Radar Pairs 16\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "prism-pairs-24",
@@ -1187,7 +1187,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Prism+Pairs+24&variant=prism-pairs-24&speed=1&size=24&color=%2338BDF8&mode=normal&target=0\" title=\"Prism Pairs 24\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Prism+Pairs+24&variant=prism-pairs-24&speed=1&size=24&color=%2338BDF8&mode=normal&target=0\" title=\"Prism Pairs 24\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sprint-match-12",
@@ -1197,7 +1197,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Sprint+Match+12&variant=sprint-match-12&speed=1&size=12&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Match 12\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Sprint+Match+12&variant=sprint-match-12&speed=1&size=12&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Match 12\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "echo-cards-20",
@@ -1207,7 +1207,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Echo+Cards+20&variant=echo-cards-20&speed=1&size=20&color=%2310B981&mode=normal&target=0\" title=\"Echo Cards 20\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Echo+Cards+20&variant=echo-cards-20&speed=1&size=20&color=%2310B981&mode=normal&target=0\" title=\"Echo Cards 20\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cipher-grid-16",
@@ -1217,7 +1217,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Cipher+Grid+16&variant=cipher-grid-16&speed=1&size=16&color=%23EF4444&mode=normal&target=0\" title=\"Cipher Grid 16\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Cipher+Grid+16&variant=cipher-grid-16&speed=1&size=16&color=%23EF4444&mode=normal&target=0\" title=\"Cipher Grid 16\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "apex-memory-24",
@@ -1227,7 +1227,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Apex+Memory+24&variant=apex-memory-24&speed=1&size=24&color=%2310B981&mode=normal&target=0\" title=\"Apex Memory 24\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Apex+Memory+24&variant=apex-memory-24&speed=1&size=24&color=%2310B981&mode=normal&target=0\" title=\"Apex Memory 24\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pulse-pairs-20",
@@ -1237,7 +1237,7 @@
     "controls": "Click / Tap Cards",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Pulse+Pairs+20&variant=pulse-pairs-20&speed=1&size=20&color=%2338BDF8&mode=normal&target=0\" title=\"Pulse Pairs 20\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=memory&title=Pulse+Pairs+20&variant=pulse-pairs-20&speed=1&size=20&color=%2338BDF8&mode=normal&target=0\" title=\"Pulse Pairs 20\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "classic-15-puzzle",
@@ -1247,7 +1247,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=15-Tile+Classic&variant=classic-15-puzzle&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"15-Tile Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=15-Tile+Classic&variant=classic-15-puzzle&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"15-Tile Classic\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "mini-8-slider",
@@ -1257,7 +1257,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=8-Tile+Pocket&variant=mini-8-slider&speed=1&size=3&color=%2310B981&mode=normal&target=0\" title=\"8-Tile Pocket\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=8-Tile+Pocket&variant=mini-8-slider&speed=1&size=3&color=%2310B981&mode=normal&target=0\" title=\"8-Tile Pocket\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "giant-24-slider",
@@ -1267,7 +1267,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=24-Tile+Colossus&variant=giant-24-slider&speed=1&size=5&color=%2338BDF8&mode=normal&target=0\" title=\"24-Tile Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=24-Tile+Colossus&variant=giant-24-slider&speed=1&size=5&color=%2338BDF8&mode=normal&target=0\" title=\"24-Tile Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chrono-slider-4",
@@ -1277,7 +1277,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Chrono+Slider+4x4&variant=chrono-slider-4&speed=1&size=4&color=%23A855F7&mode=normal&target=0\" title=\"Chrono Slider 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Chrono+Slider+4x4&variant=chrono-slider-4&speed=1&size=4&color=%23A855F7&mode=normal&target=0\" title=\"Chrono Slider 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pocket-shift-3",
@@ -1287,7 +1287,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Pocket+Shift+3x3&variant=pocket-shift-3&speed=1&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Pocket Shift 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Pocket+Shift+3x3&variant=pocket-shift-3&speed=1&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Pocket Shift 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "matrix-25-shift",
@@ -1297,7 +1297,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Matrix+Shift+5x5&variant=matrix-25-shift&speed=1&size=5&color=%2310B981&mode=normal&target=0\" title=\"Matrix Shift 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Matrix+Shift+5x5&variant=matrix-25-shift&speed=1&size=5&color=%2310B981&mode=normal&target=0\" title=\"Matrix Shift 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "amber-order-4",
@@ -1307,7 +1307,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Amber+Order+4x4&variant=amber-order-4&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Amber Order 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Amber+Order+4x4&variant=amber-order-4&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Amber Order 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "quad-shift-4",
@@ -1317,7 +1317,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Quad+Shift+4x4&variant=quad-shift-4&speed=1&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Quad Shift 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Quad+Shift+4x4&variant=quad-shift-4&speed=1&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Quad Shift 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "nano-slider-3",
@@ -1327,7 +1327,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Nano+Slider+3x3&variant=nano-slider-3&speed=1&size=3&color=%23EF4444&mode=normal&target=0\" title=\"Nano Slider 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Nano+Slider+3x3&variant=nano-slider-3&speed=1&size=3&color=%23EF4444&mode=normal&target=0\" title=\"Nano Slider 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "titan-slider-5",
@@ -1337,7 +1337,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Titan+Slider+5x5&variant=titan-slider-5&speed=1&size=5&color=%23F59E0B&mode=normal&target=0\" title=\"Titan Slider 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Titan+Slider+5x5&variant=titan-slider-5&speed=1&size=5&color=%23F59E0B&mode=normal&target=0\" title=\"Titan Slider 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "vault-tiles-4",
@@ -1347,7 +1347,7 @@
     "controls": "Click / Tap Tiles",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Vault+Tiles+4x4&variant=vault-tiles-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Vault Tiles 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=sliding&title=Vault+Tiles+4x4&variant=vault-tiles-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Vault Tiles 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cyber-pong",
@@ -1357,7 +1357,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Table+Pong+Classic&variant=cyber-pong&speed=1&size=74&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Table Pong Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Table+Pong+Classic&variant=cyber-pong&speed=1&size=74&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Table Pong Classic\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pong-2p-duel",
@@ -1367,7 +1367,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Pong+2-Player+Duel&variant=pong-2p-duel&speed=1.1&size=74&color=%23F59E0B&mode=two-player&target=7\" title=\"Pong 2-Player Duel\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Pong+2-Player+Duel&variant=pong-2p-duel&speed=1.1&size=74&color=%23F59E0B&mode=two-player&target=7\" title=\"Pong 2-Player Duel\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pong-hard-ai",
@@ -1377,7 +1377,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Pro+AI+Pong&variant=pong-hard-ai&speed=1.25&size=68&color=%23EF4444&mode=ai-hard&target=7\" title=\"Pro AI Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Pro+AI+Pong&variant=pong-hard-ai&speed=1.25&size=68&color=%23EF4444&mode=ai-hard&target=7\" title=\"Pro AI Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-rally-pong",
@@ -1387,7 +1387,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Hyper+Rally+Pong&variant=hyper-rally-pong&speed=1.5&size=70&color=%2310B981&mode=ai-hard&target=11\" title=\"Hyper Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Hyper+Rally+Pong&variant=hyper-rally-pong&speed=1.5&size=70&color=%2310B981&mode=ai-hard&target=11\" title=\"Hyper Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "micro-paddle-pong",
@@ -1397,7 +1397,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Micro+Paddle+Pong&variant=micro-paddle-pong&speed=1.15&size=48&color=%23A855F7&mode=ai-easy&target=5\" title=\"Micro Paddle Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Micro+Paddle+Pong&variant=micro-paddle-pong&speed=1.15&size=48&color=%23A855F7&mode=ai-easy&target=5\" title=\"Micro Paddle Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pong-2p-blitz",
@@ -1407,7 +1407,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=2P+Blitz+Pong&variant=pong-2p-blitz&speed=1.4&size=66&color=%23EA580C&mode=two-player&target=5\" title=\"2P Blitz Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=2P+Blitz+Pong&variant=pong-2p-blitz&speed=1.4&size=66&color=%23EA580C&mode=two-player&target=5\" title=\"2P Blitz Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "grand-master-pong",
@@ -1417,7 +1417,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Grandmaster+Pong&variant=grand-master-pong&speed=1.35&size=64&color=%23F59E0B&mode=ai-pro&target=9\" title=\"Grandmaster Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Grandmaster+Pong&variant=grand-master-pong&speed=1.35&size=64&color=%23F59E0B&mode=ai-pro&target=9\" title=\"Grandmaster Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chill-rally-pong",
@@ -1427,7 +1427,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Chill+Rally+Pong&variant=chill-rally-pong&speed=0.85&size=94&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Chill Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Chill+Rally+Pong&variant=chill-rally-pong&speed=0.85&size=94&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Chill Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "marathon-pong-15",
@@ -1437,7 +1437,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Marathon+Pong+15&variant=marathon-pong-15&speed=1.2&size=72&color=%2310B981&mode=ai-hard&target=15\" title=\"Marathon Pong 15\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Marathon+Pong+15&variant=marathon-pong-15&speed=1.2&size=72&color=%2310B981&mode=ai-hard&target=15\" title=\"Marathon Pong 15\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "duel-2p-pro",
@@ -1447,7 +1447,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=2P+Arena+Pong&variant=duel-2p-pro&speed=1.25&size=62&color=%2338BDF8&mode=two-player&target=11\" title=\"2P Arena Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=2P+Arena+Pong&variant=duel-2p-pro&speed=1.25&size=62&color=%2338BDF8&mode=two-player&target=11\" title=\"2P Arena Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sonic-bounce-pong",
@@ -1457,7 +1457,7 @@
     "controls": "Mouse / W & S / Arrows",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Sonic+Bounce+Pong&variant=sonic-bounce-pong&speed=1.65&size=68&color=%23EF4444&mode=ai-pro&target=7\" title=\"Sonic Bounce Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=pong&title=Sonic+Bounce+Pong&variant=sonic-bounce-pong&speed=1.65&size=68&color=%23EF4444&mode=ai-pro&target=7\" title=\"Sonic Bounce Pong\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sky-flapper",
@@ -1467,7 +1467,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Sky+Flapper&variant=sky-flapper&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Sky Flapper\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Sky+Flapper&variant=sky-flapper&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Sky Flapper\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "lunar-glider",
@@ -1477,7 +1477,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Lunar+Glider&variant=lunar-glider&speed=1.05&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Lunar Glider\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Lunar+Glider&variant=lunar-glider&speed=1.05&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Lunar Glider\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-wing",
@@ -1487,7 +1487,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Turbo+Wing&variant=turbo-wing&speed=1.45&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Wing\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Turbo+Wing&variant=turbo-wing&speed=1.45&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Wing\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "needle-flyer",
@@ -1497,7 +1497,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Needle+Flyer&variant=needle-flyer&speed=1.1&size=0&color=%23EF4444&mode=tight&target=0\" title=\"Needle Flyer\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Needle+Flyer&variant=needle-flyer&speed=1.1&size=0&color=%23EF4444&mode=tight&target=0\" title=\"Needle Flyer\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "heavy-jet",
@@ -1507,7 +1507,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Heavy+Jet+Hop&variant=heavy-jet&speed=1.15&size=0&color=%23EA580C&mode=heavy&target=0\" title=\"Heavy Jet Hop\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Heavy+Jet+Hop&variant=heavy-jet&speed=1.15&size=0&color=%23EA580C&mode=heavy&target=0\" title=\"Heavy Jet Hop\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "orbit-hopper",
@@ -1517,7 +1517,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Orbit+Hopper&variant=orbit-hopper&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Orbit Hopper\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Orbit+Hopper&variant=orbit-hopper&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Orbit Hopper\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "mach-dash",
@@ -1527,7 +1527,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Mach+Dash&variant=mach-dash&speed=1.65&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Mach Dash\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Mach+Dash&variant=mach-dash&speed=1.65&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Mach Dash\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "canyon-thread",
@@ -1537,7 +1537,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Canyon+Thread&variant=canyon-thread&speed=1.3&size=0&color=%2338BDF8&mode=tight&target=0\" title=\"Canyon Thread\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Canyon+Thread&variant=canyon-thread&speed=1.3&size=0&color=%2338BDF8&mode=tight&target=0\" title=\"Canyon Thread\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "feather-drift",
@@ -1547,7 +1547,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Feather+Drift&variant=feather-drift&speed=0.85&size=0&color=%2310B981&mode=moon&target=0\" title=\"Feather Drift\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Feather+Drift&variant=feather-drift&speed=0.85&size=0&color=%2310B981&mode=moon&target=0\" title=\"Feather Drift\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "iron-falcon",
@@ -1557,7 +1557,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Iron+Falcon&variant=iron-falcon&speed=1.15&size=0&color=%23EF4444&mode=heavy&target=0\" title=\"Iron Falcon\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Iron+Falcon&variant=iron-falcon&speed=1.15&size=0&color=%23EF4444&mode=heavy&target=0\" title=\"Iron Falcon\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pixel-glide",
@@ -1567,7 +1567,7 @@
     "controls": "Space / Click / Tap",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Pixel+Glide&variant=pixel-glide&speed=1.2&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Pixel Glide\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=flappy&title=Pixel+Glide&variant=pixel-glide&speed=1.2&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Pixel Glide\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "star-vanguard",
@@ -1577,7 +1577,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Star+Vanguard&variant=star-vanguard&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Star Vanguard\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Star+Vanguard&variant=star-vanguard&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Star Vanguard\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "spread-nova",
@@ -1587,7 +1587,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Spread+Nova&variant=spread-nova&speed=1.15&size=0&color=%2338BDF8&mode=spread&target=0\" title=\"Spread Nova\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Spread+Nova&variant=spread-nova&speed=1.15&size=0&color=%2338BDF8&mode=spread&target=0\" title=\"Spread Nova\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "rapid-laser-wing",
@@ -1597,7 +1597,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Rapid+Laser+Wing&variant=rapid-laser-wing&speed=1.2&size=0&color=%23F59E0B&mode=rapid&target=0\" title=\"Rapid Laser Wing\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Rapid+Laser+Wing&variant=rapid-laser-wing&speed=1.2&size=0&color=%23F59E0B&mode=rapid&target=0\" title=\"Rapid Laser Wing\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "galactic-blitz",
@@ -1607,7 +1607,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Galactic+Blitz&variant=galactic-blitz&speed=1.45&size=0&color=%23EF4444&mode=rapid&target=0\" title=\"Galactic Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Galactic+Blitz&variant=galactic-blitz&speed=1.45&size=0&color=%23EF4444&mode=rapid&target=0\" title=\"Galactic Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "void-defender",
@@ -1617,7 +1617,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Void+Defender&variant=void-defender&speed=1.1&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Void Defender\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Void+Defender&variant=void-defender&speed=1.1&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Void Defender\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "tri-wing-strike",
@@ -1627,7 +1627,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Tri-Wing+Strike&variant=tri-wing-strike&speed=1.35&size=0&color=%23EA580C&mode=spread&target=0\" title=\"Tri-Wing Strike\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Tri-Wing+Strike&variant=tri-wing-strike&speed=1.35&size=0&color=%23EA580C&mode=spread&target=0\" title=\"Tri-Wing Strike\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "orbital-guard",
@@ -1637,7 +1637,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Orbital+Guard&variant=orbital-guard&speed=1.25&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orbital Guard\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Orbital+Guard&variant=orbital-guard&speed=1.25&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orbital Guard\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pulse-interceptor",
@@ -1647,7 +1647,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Pulse+Interceptor&variant=pulse-interceptor&speed=1.3&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Pulse Interceptor\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Pulse+Interceptor&variant=pulse-interceptor&speed=1.3&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Pulse Interceptor\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "omega-fleet",
@@ -1657,7 +1657,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Omega+Fleet&variant=omega-fleet&speed=1.6&size=0&color=%23EF4444&mode=spread&target=0\" title=\"Omega Fleet\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Omega+Fleet&variant=omega-fleet&speed=1.6&size=0&color=%23EF4444&mode=spread&target=0\" title=\"Omega Fleet\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "solar-ranger",
@@ -1667,7 +1667,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Solar+Ranger&variant=solar-ranger&speed=0.95&size=0&color=%23F59E0B&mode=spread&target=0\" title=\"Solar Ranger\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Solar+Ranger&variant=solar-ranger&speed=0.95&size=0&color=%23F59E0B&mode=spread&target=0\" title=\"Solar Ranger\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "comet-warden",
@@ -1677,7 +1677,7 @@
     "controls": "A & D / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Comet+Warden&variant=comet-warden&speed=1.4&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Comet Warden\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=shooter&title=Comet+Warden&variant=comet-warden&speed=1.4&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Comet Warden\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "core-evader",
@@ -1687,7 +1687,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Core+Evader&variant=core-evader&speed=1&size=0&color=%2338BDF8&mode=classic&target=0\" title=\"Core Evader\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Core+Evader&variant=core-evader&speed=1&size=0&color=%2338BDF8&mode=classic&target=0\" title=\"Core Evader\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "crossfire-arena",
@@ -1697,7 +1697,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Crossfire+Arena&variant=crossfire-arena&speed=1.1&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Crossfire Arena\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Crossfire+Arena&variant=crossfire-arena&speed=1.1&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Crossfire Arena\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "meteor-shower",
@@ -1707,7 +1707,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Meteor+Shower&variant=meteor-shower&speed=1.2&size=0&color=%23F59E0B&mode=meteor&target=0\" title=\"Meteor Shower\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Meteor+Shower&variant=meteor-shower&speed=1.2&size=0&color=%23F59E0B&mode=meteor&target=0\" title=\"Meteor Shower\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-evasion",
@@ -1717,7 +1717,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Hyper+Evasion&variant=hyper-evasion&speed=1.5&size=0&color=%2310B981&mode=classic&target=0\" title=\"Hyper Evasion\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Hyper+Evasion&variant=hyper-evasion&speed=1.5&size=0&color=%2310B981&mode=classic&target=0\" title=\"Hyper Evasion\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "laser-matrix",
@@ -1727,7 +1727,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Laser+Matrix&variant=laser-matrix&speed=1.35&size=0&color=%23A855F7&mode=crossfire&target=0\" title=\"Laser Matrix\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Laser+Matrix&variant=laser-matrix&speed=1.35&size=0&color=%23A855F7&mode=crossfire&target=0\" title=\"Laser Matrix\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "asteroid-storm",
@@ -1737,7 +1737,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Asteroid+Storm&variant=asteroid-storm&speed=1.4&size=0&color=%23EA580C&mode=meteor&target=0\" title=\"Asteroid Storm\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Asteroid+Storm&variant=asteroid-storm&speed=1.4&size=0&color=%23EA580C&mode=meteor&target=0\" title=\"Asteroid Storm\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "orb-collector",
@@ -1747,7 +1747,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Orb+Collector&variant=orb-collector&speed=0.9&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orb Collector\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Orb+Collector&variant=orb-collector&speed=0.9&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orb Collector\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hazard-surge",
@@ -1757,7 +1757,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Hazard+Surge&variant=hazard-surge&speed=1.65&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Hazard Surge\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Hazard+Surge&variant=hazard-surge&speed=1.65&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Hazard Surge\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "comet-dodge",
@@ -1767,7 +1767,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Comet+Dodge&variant=comet-dodge&speed=1.25&size=0&color=%2338BDF8&mode=meteor&target=0\" title=\"Comet Dodge\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Comet+Dodge&variant=comet-dodge&speed=1.25&size=0&color=%2338BDF8&mode=meteor&target=0\" title=\"Comet Dodge\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "reactor-dash",
@@ -1777,7 +1777,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Reactor+Dash&variant=reactor-dash&speed=1.3&size=0&color=%23F59E0B&mode=crossfire&target=0\" title=\"Reactor Dash\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Reactor+Dash&variant=reactor-dash&speed=1.3&size=0&color=%23F59E0B&mode=crossfire&target=0\" title=\"Reactor Dash\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pulse-survivor",
@@ -1787,7 +1787,7 @@
     "controls": "WASD / Arrows / Mouse",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Pulse+Survivor&variant=pulse-survivor&speed=1.45&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Pulse Survivor\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=dodge&title=Pulse+Survivor&variant=pulse-survivor&speed=1.45&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Pulse Survivor\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "ridge-runner",
@@ -1797,7 +1797,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Ridge+Runner&variant=ridge-runner&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Ridge Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Ridge+Runner&variant=ridge-runner&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Ridge Runner\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "moon-jumper",
@@ -1807,7 +1807,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Moon+Jumper&variant=moon-jumper&speed=1.1&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Moon Jumper\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Moon+Jumper&variant=moon-jumper&speed=1.1&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Moon Jumper\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-dasher",
@@ -1817,7 +1817,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Turbo+Dasher&variant=turbo-dasher&speed=1.4&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Dasher\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Turbo+Dasher&variant=turbo-dasher&speed=1.4&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Dasher\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "skyline-sprint",
@@ -1827,7 +1827,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Skyline+Sprint&variant=skyline-sprint&speed=1.2&size=0&color=%23EA580C&mode=classic&target=0\" title=\"Skyline Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Skyline+Sprint&variant=skyline-sprint&speed=1.2&size=0&color=%23EA580C&mode=classic&target=0\" title=\"Skyline Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "zero-g-sprint",
@@ -1837,7 +1837,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Zero-G+Sprint&variant=zero-g-sprint&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Zero-G Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Zero-G+Sprint&variant=zero-g-sprint&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Zero-G Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "volt-runner",
@@ -1847,7 +1847,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Volt+Runner&variant=volt-runner&speed=1.55&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Volt Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Volt+Runner&variant=volt-runner&speed=1.55&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Volt Runner\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "ember-stride",
@@ -1857,7 +1857,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Ember+Stride&variant=ember-stride&speed=0.95&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Ember Stride\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Ember+Stride&variant=ember-stride&speed=0.95&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Ember Stride\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "astro-leap",
@@ -1867,7 +1867,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Astro+Leap&variant=astro-leap&speed=0.9&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Astro Leap\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Astro+Leap&variant=astro-leap&speed=0.9&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Astro Leap\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "cyber-hurdles",
@@ -1877,7 +1877,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Cyber+Hurdles&variant=cyber-hurdles&speed=1.3&size=0&color=%2310B981&mode=classic&target=0\" title=\"Cyber Hurdles\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Cyber+Hurdles&variant=cyber-hurdles&speed=1.3&size=0&color=%2310B981&mode=classic&target=0\" title=\"Cyber Hurdles\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "apex-stride",
@@ -1887,7 +1887,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Apex+Stride&variant=apex-stride&speed=1.65&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Apex Stride\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Apex+Stride&variant=apex-stride&speed=1.65&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Apex Stride\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "comet-runner",
@@ -1897,7 +1897,7 @@
     "controls": "Space / Up / Click",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Comet+Runner&variant=comet-runner&speed=1.45&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Comet Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=platformer&title=Comet+Runner&variant=comet-runner&speed=1.45&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Comet Runner\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "midnight-highway",
@@ -1907,7 +1907,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Midnight+Highway&variant=midnight-highway&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Midnight Highway\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Midnight+Highway&variant=midnight-highway&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Midnight Highway\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "triple-lane-drift",
@@ -1917,7 +1917,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Triple+Lane+Drift&variant=triple-lane-drift&speed=1.15&size=3&color=%2338BDF8&mode=normal&target=0\" title=\"Triple Lane Drift\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Triple+Lane+Drift&variant=triple-lane-drift&speed=1.15&size=3&color=%2338BDF8&mode=normal&target=0\" title=\"Triple Lane Drift\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "five-lane-autobahn",
@@ -1927,7 +1927,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Five-Lane+Autobahn&variant=five-lane-autobahn&speed=1.25&size=5&color=%2310B981&mode=normal&target=0\" title=\"Five-Lane Autobahn\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Five-Lane+Autobahn&variant=five-lane-autobahn&speed=1.25&size=5&color=%2310B981&mode=normal&target=0\" title=\"Five-Lane Autobahn\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "nitro-gt",
@@ -1937,7 +1937,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Nitro+GT&variant=nitro-gt&speed=1.5&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Nitro GT\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Nitro+GT&variant=nitro-gt&speed=1.5&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Nitro GT\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "street-rush-3",
@@ -1947,7 +1947,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Street+Rush+3&variant=street-rush-3&speed=1.35&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Street Rush 3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Street+Rush+3&variant=street-rush-3&speed=1.35&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Street Rush 3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "super-speedway",
@@ -1957,7 +1957,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Super+Speedway&variant=super-speedway&speed=1.45&size=5&color=%23A855F7&mode=normal&target=0\" title=\"Super Speedway\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Super+Speedway&variant=super-speedway&speed=1.45&size=5&color=%23A855F7&mode=normal&target=0\" title=\"Super Speedway\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chill-cruise",
@@ -1967,7 +1967,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Sunset+Cruise&variant=chill-cruise&speed=0.85&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Sunset Cruise\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Sunset+Cruise&variant=chill-cruise&speed=0.85&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Sunset Cruise\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "apex-gp-4",
@@ -1977,7 +1977,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Apex+GP&variant=apex-gp-4&speed=1.65&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Apex GP\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Apex+GP&variant=apex-gp-4&speed=1.65&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Apex GP\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "canyon-express",
@@ -1987,7 +1987,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Canyon+Express&variant=canyon-express&speed=1.4&size=3&color=%2310B981&mode=normal&target=0\" title=\"Canyon Express\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Canyon+Express&variant=canyon-express&speed=1.4&size=3&color=%2310B981&mode=normal&target=0\" title=\"Canyon Express\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "metro-overdrive",
@@ -1997,7 +1997,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Metro+Overdrive&variant=metro-overdrive&speed=1.3&size=5&color=%23EF4444&mode=normal&target=0\" title=\"Metro Overdrive\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Metro+Overdrive&variant=metro-overdrive&speed=1.3&size=5&color=%23EF4444&mode=normal&target=0\" title=\"Metro Overdrive\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-sprint-4",
@@ -2007,7 +2007,7 @@
     "controls": "Left & Right / Tap Lane",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Turbo+Sprint&variant=turbo-sprint-4&speed=1.25&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Turbo Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=racer&title=Turbo+Sprint&variant=turbo-sprint-4&speed=1.25&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Turbo Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "block-stacker",
@@ -2017,7 +2017,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Block+Stacker&variant=block-stacker&speed=1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Block Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Block+Stacker&variant=block-stacker&speed=1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Block Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sprint-blocks",
@@ -2027,7 +2027,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Sprint+Blocks&variant=sprint-blocks&speed=1.4&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Sprint+Blocks&variant=sprint-blocks&speed=1.4&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-stack",
@@ -2037,7 +2037,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Hyper+Stack&variant=hyper-stack&speed=1.8&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Hyper+Stack&variant=hyper-stack&speed=1.8&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Stack\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "zen-stacker",
@@ -2047,7 +2047,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Zen+Stacker&variant=zen-stacker&speed=0.75&size=0&color=%2310B981&mode=normal&target=0\" title=\"Zen Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Zen+Stacker&variant=zen-stacker&speed=0.75&size=0&color=%2310B981&mode=normal&target=0\" title=\"Zen Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "neon-bricks-stack",
@@ -2057,7 +2057,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Reactor+Stack&variant=neon-bricks-stack&speed=1.25&size=0&color=%23A855F7&mode=normal&target=0\" title=\"Reactor Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Reactor+Stack&variant=neon-bricks-stack&speed=1.25&size=0&color=%23A855F7&mode=normal&target=0\" title=\"Reactor Stack\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "blitz-blocks",
@@ -2067,7 +2067,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Blitz+Blocks&variant=blitz-blocks&speed=2&size=0&color=%23EA580C&mode=normal&target=0\" title=\"Blitz Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Blitz+Blocks&variant=blitz-blocks&speed=2&size=0&color=%23EA580C&mode=normal&target=0\" title=\"Blitz Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "arcade-drops",
@@ -2077,7 +2077,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Arcade+Drops&variant=arcade-drops&speed=1.1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Arcade Drops\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Arcade+Drops&variant=arcade-drops&speed=1.1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Arcade Drops\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "marathon-stack",
@@ -2087,7 +2087,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Marathon+Stack&variant=marathon-stack&speed=0.9&size=0&color=%2310B981&mode=normal&target=0\" title=\"Marathon Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Marathon+Stack&variant=marathon-stack&speed=0.9&size=0&color=%2310B981&mode=normal&target=0\" title=\"Marathon Stack\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-fit",
@@ -2097,7 +2097,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Turbo+Fit&variant=turbo-fit&speed=1.6&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Fit\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Turbo+Fit&variant=turbo-fit&speed=1.6&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Fit\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "matrix-drop",
@@ -2107,7 +2107,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Matrix+Drop&variant=matrix-drop&speed=1.3&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Matrix Drop\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Matrix+Drop&variant=matrix-drop&speed=1.3&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Matrix Drop\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "omega-stacker",
@@ -2117,7 +2117,7 @@
     "controls": "Arrows / Space Drop",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Omega+Stacker&variant=omega-stacker&speed=2.2&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Omega Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tetris&title=Omega+Stacker&variant=omega-stacker&speed=2.2&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Omega Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "tic-tac-toe-ai",
@@ -2127,7 +2127,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Tic-Tac-Toe+vs+CPU&variant=tic-tac-toe-ai&speed=1&size=3&color=%23F59E0B&mode=ai&target=0\" title=\"Tic-Tac-Toe vs CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=Tic-Tac-Toe+vs+CPU&variant=tic-tac-toe-ai&speed=1&size=3&color=%23F59E0B&mode=ai&target=0\" title=\"Tic-Tac-Toe vs CPU\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "tic-tac-toe-2p",
@@ -2137,7 +2137,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Tic-Tac-Toe+2P&variant=tic-tac-toe-2p&speed=1&size=3&color=%2338BDF8&mode=two-player&target=0\" title=\"Tic-Tac-Toe 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=Tic-Tac-Toe+2P&variant=tic-tac-toe-2p&speed=1&size=3&color=%2338BDF8&mode=two-player&target=0\" title=\"Tic-Tac-Toe 2P\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "connect-4-grid-ai",
@@ -2147,7 +2147,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=4x4+Grid+Duel+CPU&variant=connect-4-grid-ai&speed=1&size=4&color=%2310B981&mode=ai&target=0\" title=\"4x4 Grid Duel CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=4x4+Grid+Duel+CPU&variant=connect-4-grid-ai&speed=1&size=4&color=%2310B981&mode=ai&target=0\" title=\"4x4 Grid Duel CPU\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "connect-4-grid-2p",
@@ -2157,7 +2157,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=4x4+Grid+Duel+2P&variant=connect-4-grid-2p&speed=1&size=4&color=%23A855F7&mode=two-player&target=0\" title=\"4x4 Grid Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=4x4+Grid+Duel+2P&variant=connect-4-grid-2p&speed=1&size=4&color=%23A855F7&mode=two-player&target=0\" title=\"4x4 Grid Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "gomoku-5x5-ai",
@@ -2167,7 +2167,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=5x5+Tactics+CPU&variant=gomoku-5x5-ai&speed=1&size=5&color=%23EA580C&mode=ai&target=0\" title=\"5x5 Tactics CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=5x5+Tactics+CPU&variant=gomoku-5x5-ai&speed=1&size=5&color=%23EA580C&mode=ai&target=0\" title=\"5x5 Tactics CPU\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "gomoku-5x5-2p",
@@ -2177,7 +2177,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=5x5+Tactics+2P&variant=gomoku-5x5-2p&speed=1&size=5&color=%2338BDF8&mode=two-player&target=0\" title=\"5x5 Tactics 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=5x5+Tactics+2P&variant=gomoku-5x5-2p&speed=1&size=5&color=%2338BDF8&mode=two-player&target=0\" title=\"5x5 Tactics 2P\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "arena-6x6-ai",
@@ -2187,7 +2187,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=6x6+Grid+Arena+CPU&variant=arena-6x6-ai&speed=1&size=6&color=%2310B981&mode=ai&target=0\" title=\"6x6 Grid Arena CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=6x6+Grid+Arena+CPU&variant=arena-6x6-ai&speed=1&size=6&color=%2310B981&mode=ai&target=0\" title=\"6x6 Grid Arena CPU\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "arena-6x6-2p",
@@ -2197,7 +2197,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=6x6+Grid+Arena+2P&variant=arena-6x6-2p&speed=1&size=6&color=%23F59E0B&mode=two-player&target=0\" title=\"6x6 Grid Arena 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=6x6+Grid+Arena+2P&variant=arena-6x6-2p&speed=1&size=6&color=%23F59E0B&mode=two-player&target=0\" title=\"6x6 Grid Arena 2P\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "quick-x-o",
@@ -2207,7 +2207,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Quick+X+%26+O&variant=quick-x-o&speed=1&size=3&color=%23EF4444&mode=ai&target=0\" title=\"Quick X & O\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=Quick+X+%26+O&variant=quick-x-o&speed=1&size=3&color=%23EF4444&mode=ai&target=0\" title=\"Quick X & O\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "quad-matrix-ai",
@@ -2217,7 +2217,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Quad+Matrix+CPU&variant=quad-matrix-ai&speed=1&size=4&color=%2338BDF8&mode=ai&target=0\" title=\"Quad Matrix CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=Quad+Matrix+CPU&variant=quad-matrix-ai&speed=1&size=4&color=%2338BDF8&mode=ai&target=0\" title=\"Quad Matrix CPU\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "penta-duel-2p",
@@ -2227,7 +2227,7 @@
     "controls": "Click / Tap Grid",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Penta+Duel+2P&variant=penta-duel-2p&speed=1&size=5&color=%2310B981&mode=two-player&target=0\" title=\"Penta Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=tictactoe&title=Penta+Duel+2P&variant=penta-duel-2p&speed=1&size=5&color=%2310B981&mode=two-player&target=0\" title=\"Penta Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "echo-pads-4",
@@ -2237,7 +2237,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Echo+Pads+Classic&variant=echo-pads-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Echo Pads Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Echo+Pads+Classic&variant=echo-pads-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Echo Pads Classic\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hex-echo-6",
@@ -2247,7 +2247,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Hex+Echo+6-Pad&variant=hex-echo-6&speed=1&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Hex Echo 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Hex+Echo+6-Pad&variant=hex-echo-6&speed=1&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Hex Echo 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-echo-4",
@@ -2257,7 +2257,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Turbo+Echo+4&variant=turbo-echo-4&speed=1.45&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Echo 4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Turbo+Echo+4&variant=turbo-echo-4&speed=1.45&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Echo 4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "blitz-echo-6",
@@ -2267,7 +2267,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Blitz+Echo+6&variant=blitz-echo-6&speed=1.4&size=6&color=%23EF4444&mode=normal&target=0\" title=\"Blitz Echo 6\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Blitz+Echo+6&variant=blitz-echo-6&speed=1.4&size=6&color=%23EF4444&mode=normal&target=0\" title=\"Blitz Echo 6\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "zen-tones-4",
@@ -2277,7 +2277,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Zen+Tones+4&variant=zen-tones-4&speed=0.8&size=4&color=%2310B981&mode=normal&target=0\" title=\"Zen Tones 4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Zen+Tones+4&variant=zen-tones-4&speed=0.8&size=4&color=%2310B981&mode=normal&target=0\" title=\"Zen Tones 4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "synth-grid-6",
@@ -2287,7 +2287,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Synth+Grid+6&variant=synth-grid-6&speed=1.15&size=6&color=%23A855F7&mode=normal&target=0\" title=\"Synth Grid 6\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Synth+Grid+6&variant=synth-grid-6&speed=1.15&size=6&color=%23A855F7&mode=normal&target=0\" title=\"Synth Grid 6\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "pulse-recall-4",
@@ -2297,7 +2297,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Pulse+Recall+4&variant=pulse-recall-4&speed=1.25&size=4&color=%23EA580C&mode=normal&target=0\" title=\"Pulse Recall 4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Pulse+Recall+4&variant=pulse-recall-4&speed=1.25&size=4&color=%23EA580C&mode=normal&target=0\" title=\"Pulse Recall 4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sonic-6-pro",
@@ -2307,7 +2307,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Sonic+6+Pro&variant=sonic-6-pro&speed=1.65&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Sonic 6 Pro\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Sonic+6+Pro&variant=sonic-6-pro&speed=1.65&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Sonic 6 Pro\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "chord-memory-4",
@@ -2317,7 +2317,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Chord+Memory+4&variant=chord-memory-4&speed=1.1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Chord Memory 4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Chord+Memory+4&variant=chord-memory-4&speed=1.1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Chord Memory 4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "prisma-6",
@@ -2327,7 +2327,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Prisma+6-Pad&variant=prisma-6&speed=0.9&size=6&color=%2310B981&mode=normal&target=0\" title=\"Prisma 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Prisma+6-Pad&variant=prisma-6&speed=0.9&size=6&color=%2310B981&mode=normal&target=0\" title=\"Prisma 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-simon-4",
@@ -2337,7 +2337,7 @@
     "controls": "Click / Tap Pads",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Hyper+Sequence+4&variant=hyper-simon-4&speed=1.75&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Sequence 4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=simon&title=Hyper+Sequence+4&variant=hyper-simon-4&speed=1.75&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Sequence 4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "reflex-strike",
@@ -2347,7 +2347,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Reflex+Strike+3x3&variant=reflex-strike&speed=1&size=3&color=%23F59E0B&mode=classic&target=30\" title=\"Reflex Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Reflex+Strike+3x3&variant=reflex-strike&speed=1&size=3&color=%23F59E0B&mode=classic&target=30\" title=\"Reflex Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "decoy-strike",
@@ -2357,7 +2357,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Decoy+Strike+3x3&variant=decoy-strike&speed=1.1&size=3&color=%2310B981&mode=decoy&target=30\" title=\"Decoy Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Decoy+Strike+3x3&variant=decoy-strike&speed=1.1&size=3&color=%2310B981&mode=decoy&target=30\" title=\"Decoy Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "quad-reflex-4",
@@ -2367,7 +2367,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Quad+Reflex+4x4&variant=quad-reflex-4&speed=1.2&size=4&color=%2338BDF8&mode=classic&target=30\" title=\"Quad Reflex 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Quad+Reflex+4x4&variant=quad-reflex-4&speed=1.2&size=4&color=%2338BDF8&mode=classic&target=30\" title=\"Quad Reflex 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "hyper-aim-4",
@@ -2377,7 +2377,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Hyper+Aim+4x4&variant=hyper-aim-4&speed=1.5&size=4&color=%23EF4444&mode=decoy&target=45\" title=\"Hyper Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Hyper+Aim+4x4&variant=hyper-aim-4&speed=1.5&size=4&color=%23EF4444&mode=decoy&target=45\" title=\"Hyper Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "marathon-tap-60",
@@ -2387,7 +2387,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#A855F7",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Marathon+Tap+60s&variant=marathon-tap-60&speed=1.25&size=3&color=%23A855F7&mode=classic&target=60\" title=\"Marathon Tap 60s\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Marathon+Tap+60s&variant=marathon-tap-60&speed=1.25&size=3&color=%23A855F7&mode=classic&target=60\" title=\"Marathon Tap 60s\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "sniper-grid-5",
@@ -2397,7 +2397,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#EA580C",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Sniper+Grid+5x5&variant=sniper-grid-5&speed=1.3&size=5&color=%23EA580C&mode=classic&target=30\" title=\"Sniper Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Sniper+Grid+5x5&variant=sniper-grid-5&speed=1.3&size=5&color=%23EA580C&mode=classic&target=30\" title=\"Sniper Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "trap-field-4",
@@ -2407,7 +2407,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#F59E0B",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Trap+Field+4x4&variant=trap-field-4&speed=1.35&size=4&color=%23F59E0B&mode=decoy&target=30\" title=\"Trap Field 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Trap+Field+4x4&variant=trap-field-4&speed=1.35&size=4&color=%23F59E0B&mode=decoy&target=30\" title=\"Trap Field 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "blitz-15s",
@@ -2417,7 +2417,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=15-Second+Blitz&variant=blitz-15s&speed=1.55&size=3&color=%2338BDF8&mode=classic&target=15\" title=\"15-Second Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=15-Second+Blitz&variant=blitz-15s&speed=1.55&size=3&color=%2338BDF8&mode=classic&target=15\" title=\"15-Second Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "precision-5x5",
@@ -2427,7 +2427,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#10B981",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Precision+5x5&variant=precision-5x5&speed=1.15&size=5&color=%2310B981&mode=decoy&target=45\" title=\"Precision 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Precision+5x5&variant=precision-5x5&speed=1.15&size=5&color=%2310B981&mode=decoy&target=45\" title=\"Precision 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "turbo-tap-3",
@@ -2437,7 +2437,7 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#EF4444",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Turbo+Tap+3x3&variant=turbo-tap-3&speed=1.7&size=3&color=%23EF4444&mode=classic&target=30\" title=\"Turbo Tap 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Turbo+Tap+3x3&variant=turbo-tap-3&speed=1.7&size=3&color=%23EF4444&mode=classic&target=30\" title=\"Turbo Tap 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
   },
   {
     "id": "zen-aim-4",
@@ -2447,6 +2447,6 @@
     "controls": "Click / Tap Targets",
     "coverImage": "",
     "accentColor": "#38BDF8",
-    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Warmup+Aim+4x4&variant=zen-aim-4&speed=0.85&size=4&color=%2338BDF8&mode=classic&target=45\" title=\"Warmup Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+    "iframe": "<iframe src=\"./games/play.html?engine=whack&title=Warmup+Aim+4x4&variant=zen-aim-4&speed=0.85&size=4&color=%2338BDF8&mode=classic&target=45\" title=\"Warmup Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
   }
 ]

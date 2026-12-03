@@ -30,7 +30,7 @@ export default function App() {
 
     async function fetchGames() {
       try {
-        const res = await fetch('/games.json');
+        const res = await fetch('./games.json');
         if (!res.ok) {
           throw new Error(`HTTP ${res.status}`);
         }

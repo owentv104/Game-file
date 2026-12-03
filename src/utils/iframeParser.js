@@ -15,7 +15,8 @@ export function parseGameIframe(iframeHtml) {
     return null;
   }
 
-  const isLocalPath = rawSrc.startsWith('/') && !rawSrc.startsWith('//');
+  const isLocalPath =
+    (rawSrc.startsWith('/') || rawSrc.startsWith('./')) && !rawSrc.startsWith('//');
   const isHttp = /^https?:\/\//i.test(rawSrc);
 
   if (!isLocalPath && !isHttp) {

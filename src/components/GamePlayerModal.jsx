@@ -5,10 +5,30 @@ import {parseGameIframe} from '../utils/iframeParser';
 export function GamePlayerModal({game, onClose}) {
   const modalRef = useRef(null);
   const [reloadNonce, setReloadNonce] = useState(0);
+  const [proxyAvailable, setProxyAvailable] = useState(true);
   const [useProxy, setUseProxy] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
 
   const parsed = useMemo(() => (game ? parseGameIframe(game.iframe) : null), [game]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('./api/health')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && (!data || !data.ok)) {
+          setProxyAvailable(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setProxyAvailable(false);
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     setUseProxy(false);
@@ -50,13 +70,13 @@ export function GamePlayerModal({game, onClose}) {
   };
 
   const effectiveSrc = parsed
-    ? parsed.isExternal && useProxy
-      ? `/api/proxy?url=${encodeURIComponent(parsed.src)}`
+    ? parsed.isExternal && proxyAvailable && useProxy
+      ? `./api/proxy?url=${encodeURIComponent(parsed.src)}`
       : parsed.src
     : '';
 
   const sandboxPolicy =
-    parsed?.isExternal && useProxy
+    parsed?.isExternal && proxyAvailable && useProxy
       ? 'allow-scripts allow-forms allow-popups'
       : 'allow-scripts allow-same-origin allow-forms allow-popups';
 
@@ -87,7 +107,7 @@ export function GamePlayerModal({game, onClose}) {
           </div>
 
           <div className="flex flex-wrap items-center gap-2 shrink-0">
-            {parsed?.isExternal && (
+            {parsed?.isExternal && proxyAvailable && (
               <button
                 type="button"
                 onClick={() => setUseProxy((prev) => !prev)}
