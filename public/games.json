@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "cfb-27-natty",
+    "title": "CFB 27: National Championship",
+    "category": "Sports",
+    "description": "Playable 4-quarter college football title game with passing routes, sweeps, and field goals.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+National+Championship&variant=cfb-27-natty&speed=1.15&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"CFB 27: National Championship\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-gridiron-classic",
+    "title": "Retro Gridiron Bowl",
+    "category": "Sports",
+    "description": "Retro Bowl style 2D arcade football—aim spiral throws and juke defenders for touchdowns.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Gridiron+Bowl&variant=retro-gridiron-classic&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Gridiron Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-dynasty-app",
+    "title": "CFB 27 Dynasty Overview",
+    "category": "Sports",
+    "description": "College Football 27 dynasty tracker and companion app for rosters, schedules, and bowl standings.",
+    "controls": "Mouse / Touch",
+    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://simpledynastyoverview.pages.dev/\" title=\"CFB 27 Dynasty Overview\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-base44-gridiron",
+    "title": "Dynasty Gridiron (Base44)",
+    "category": "Sports",
+    "description": "College football dynasty management and playbook simulator built on Base44.",
+    "controls": "Mouse / Touch",
+    "coverImage": "/src/assets/images/cover_cfb27_1796269874975.jpg",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://dynasty-gridiron-playbook.base44.app/\" title=\"Dynasty Gridiron (Base44)\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-bowl-poki",
+    "title": "Retro Bowl (Poki)",
+    "category": "Sports",
+    "description": "Official browser edition of New Star Games retro arcade football management and passing.",
+    "controls": "Mouse / Drag to Throw",
+    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://poki.com/en/g/retro-bowl\" title=\"Retro Bowl (Poki)\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-bowl-kongregate",
+    "title": "Retro Bowl (Kongregate)",
+    "category": "Sports",
+    "description": "Manage your franchise roster and throw clutch touchdowns in the classic web port.",
+    "controls": "Mouse / Drag to Throw",
+    "coverImage": "/src/assets/images/cover_retro_bowl_1796269873614.jpg",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://www.kongregate.com/games/newstargames/retro-bowl\" title=\"Retro Bowl (Kongregate)\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "bloxd-io",
+    "title": "Bloxd.io",
+    "category": "Multiplayer",
+    "description": "Popular Chromebook voxel sandbox with parkour, bedwars, survival, and creative lobbies.",
+    "controls": "WASD + Mouse",
+    "coverImage": "/src/assets/images/cover_bloxd_io_1796269874673.jpg",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://bloxd.io/\" title=\"Bloxd.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "slow-roads",
+    "title": "Slow Roads",
+    "category": "Racing",
+    "description": "Endless procedural 3D scenic driving zen in the browser with custom weather and vehicles.",
+    "controls": "WASD / Arrow Keys",
+    "coverImage": "/src/assets/images/cover_polytrack_1796269875208.jpg",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://slowroads.io/\" title=\"Slow Roads\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "polytrack",
+    "title": "PolyTrack",
+    "category": "Racing",
+    "description": "Low-poly high-speed time-trial stunt racer with loops, jumps, and track editor.",
+    "controls": "WASD / Arrow Keys",
+    "coverImage": "/src/assets/images/cover_polytrack_1796269875208.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://kodub.itch.io/polytrack\" title=\"PolyTrack\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "territorial-io",
+    "title": "Territorial.io",
+    "category": "Strategy",
+    "description": "Expand your borders and outsmart dozens of players in fast multiplayer territory wars.",
+    "controls": "Mouse / Touch",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"https://territorial.io/\" title=\"Territorial.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cookie-clicker",
+    "title": "Cookie Clicker",
+    "category": "Arcade",
+    "description": "Bake trillions of cookies with grandmas, factories, and golden upgrades.",
+    "controls": "Mouse / Click",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://orteil.dashnet.org/cookieclicker/\" title=\"Cookie Clicker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sandspiel",
+    "title": "Sandspiel",
+    "category": "Puzzle",
+    "description": "Cellular falling-sand physics sandbox with fire, water, acid, plants, and gunpowder.",
+    "controls": "Mouse / Touch",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"https://sandspiel.club/\" title=\"Sandspiel\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "jstris",
+    "title": "Jstris",
+    "category": "Puzzle",
+    "description": "Ultra-fast multiplayer online block stacker with sprint and cheese race modes.",
+    "controls": "Arrows + Space + C/Z",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://jstris.jezevec10.com/\" title=\"Jstris\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "generals-io",
+    "title": "Generals.io",
+    "category": "Strategy",
+    "description": "Fast fog-of-war real-time strategy battle to capture opposing generals.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://generals.io/\" title=\"Generals.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "arras-io",
+    "title": "Arras.io",
+    "category": "Multiplayer",
+    "description": "Fan-favorite polygon tank upgrade shooter with dozens of classes and team modes.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://arras.io/\" title=\"Arras.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "florr-io",
+    "title": "Florr.io",
+    "category": "Multiplayer",
+    "description": "Collect rare petals and battle waves of insects across an open multiplayer garden.",
+    "controls": "Mouse / WASD",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://florr.io/\" title=\"Florr.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "venge-io",
+    "title": "Venge.io",
+    "category": "Multiplayer",
+    "description": "Fast-paced objective browser FPS featuring heroes, cards, and parkour movement.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"https://venge.io/\" title=\"Venge.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "repuls-io",
+    "title": "Repuls.io",
+    "category": "Multiplayer",
+    "description": "Sci-fi vehicle and infantry multiplayer shooter built for smooth Chromebook play.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://repuls.io/\" title=\"Repuls.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "agar-io",
+    "title": "Agar.io",
+    "category": "Multiplayer",
+    "description": "Absorb smaller cells and split to dominate the classic multiplayer petri dish.",
+    "controls": "Mouse + Space + W",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://agar.io/\" title=\"Agar.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "moomoo-io",
+    "title": "MooMoo.io",
+    "category": "Multiplayer",
+    "description": "Gather wood and stone, build fortified bases, and survive rival tribes.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://moomoo.io/\" title=\"MooMoo.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "starve-io",
+    "title": "Starve.io",
+    "category": "Multiplayer",
+    "description": "Craft tools, stay warm by campfires, and survive wild beasts and rival players.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://starve.io/\" title=\"Starve.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "taming-io",
+    "title": "Taming.io",
+    "category": "Multiplayer",
+    "description": "Tame magical pets, build bases, and battle players in survival arenas.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"https://taming.io/\" title=\"Taming.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "zombsroyale-io",
+    "title": "ZombsRoyale.io",
+    "category": "Multiplayer",
+    "description": "100-player 2D top-down battle royale with loot crates and shrinking storm zones.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://zombsroyale.io/\" title=\"ZombsRoyale.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "wings-io",
+    "title": "Wings.io",
+    "category": "Multiplayer",
+    "description": "Dogfight rival jets in the sky with missiles, lasers, and rapid-fire cannons.",
+    "controls": "Mouse + Space",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://wings.io/\" title=\"Wings.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "gats-io",
+    "title": "Gats.io",
+    "category": "Multiplayer",
+    "description": "Top-down tactical shooter with destructible cover, perks, and weapon classes.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"https://gats.io/\" title=\"Gats.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "splix-io",
+    "title": "Splix.io",
+    "category": "Multiplayer",
+    "description": "Claim blocks of territory by drawing loops and slicing rival player trails.",
+    "controls": "Arrow Keys / WASD",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://splix.io/\" title=\"Splix.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "powerline-io",
+    "title": "Powerline.io",
+    "category": "Multiplayer",
+    "description": "High-voltage neon snake arena where riding near walls boosts your speed.",
+    "controls": "Arrow Keys / WASD",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://powerline.io/\" title=\"Powerline.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "openfront-io",
+    "title": "OpenFront.io",
+    "category": "Strategy",
+    "description": "Grand-scale real-time territory, naval, and alliance warfare in the browser.",
+    "controls": "Mouse / Scroll",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://openfront.io/\" title=\"OpenFront.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "survev-io",
+    "title": "Survev.io",
+    "category": "Multiplayer",
+    "description": "Classic 2D top-down battle royale revival with bunkers, squads, and fast rounds.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://survev.io/\" title=\"Survev.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "curve-fever-pro",
+    "title": "Curve Fever Pro",
+    "category": "Multiplayer",
+    "description": "Steer continuous curves and trap opponents in tight multiplayer arenas.",
+    "controls": "Left & Right Arrows",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"https://curvefever.pro/\" title=\"Curve Fever Pro\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chrome-dino",
+    "title": "Chrome Dino Runner",
+    "category": "Arcade",
+    "description": "Classic offline dinosaur endless runner over desert cacti and pterodactyls.",
+    "controls": "Space / Up Arrow",
+    "coverImage": "",
+    "accentColor": "#94A3B8",
+    "iframe": "<iframe src=\"https://chromedino.com/\" title=\"Chrome Dino Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "little-alchemy-2",
+    "title": "Little Alchemy 2",
+    "category": "Puzzle",
+    "description": "Combine earth, water, fire, and air into over 700 surprising discoveries.",
+    "controls": "Mouse / Drag",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"https://littlealchemy2.com/\" title=\"Little Alchemy 2\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "infinite-craft",
+    "title": "Infinite Craft",
+    "category": "Puzzle",
+    "description": "Combine words and elements endlessly to discover rare concepts and first-ever combos.",
+    "controls": "Mouse / Drag",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://neal.fun/infinite-craft\" title=\"Infinite Craft\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "minesweeper-online",
+    "title": "Minesweeper Online",
+    "category": "Strategy",
+    "description": "Competitive browser minesweeper with no-guess boards, quests, and rankings.",
+    "controls": "Mouse Click / Right Flag",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://minesweeper.online/\" title=\"Minesweeper Online\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-rose-bowl",
+    "title": "CFB 27: Rose Bowl Classic",
+    "category": "Sports",
+    "description": "Sun-soaked New Year bowl matchup with balanced pro defenses.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Rose+Bowl+Classic&variant=cfb-27-rose-bowl&speed=1.05&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Rose Bowl Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-sec-showdown",
+    "title": "CFB 27: SEC Showdown",
+    "category": "Sports",
+    "description": "Hard-hitting defensive speed across all four quarters.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+SEC+Showdown&variant=cfb-27-sec-showdown&speed=1.2&size=0&color=%2338BDF8&mode=heisman&target=0\" title=\"CFB 27: SEC Showdown\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-snow-bowl",
+    "title": "CFB 27: Big Ten Snow Bowl",
+    "category": "Sports",
+    "description": "Winter turf showdown under icy stadium conditions.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#94A3B8",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Big+Ten+Snow+Bowl&variant=cfb-27-snow-bowl&speed=1.05&size=0&color=%2394A3B8&mode=snow&target=0\" title=\"CFB 27: Big Ten Snow Bowl\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-bowl-2min",
+    "title": "Retro Bowl: 2-Minute Blitz",
+    "category": "Sports",
+    "description": "Fast 8-play quarters built for rapid comeback drives.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+2-Minute+Blitz&variant=retro-bowl-2min&speed=1.1&size=0&color=%23EA580C&mode=blitz&target=0\" title=\"Retro Bowl: 2-Minute Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-heisman",
+    "title": "CFB 27: Heisman Mode",
+    "category": "Sports",
+    "description": "Six fast defenders swarm every receiver route and sweep.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Heisman+Mode&variant=cfb-27-heisman&speed=1.3&size=0&color=%23A855F7&mode=heisman&target=0\" title=\"CFB 27: Heisman Mode\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-red-river",
+    "title": "CFB 27: Red River Rivalry",
+    "category": "Sports",
+    "description": "High-scoring rivalry shootout with deep passing lanes.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Red+River+Rivalry&variant=cfb-27-red-river&speed=1&size=0&color=%23EF4444&mode=normal&target=0\" title=\"CFB 27: Red River Rivalry\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-bowl-rookie",
+    "title": "Retro Bowl: Rookie Camp",
+    "category": "Sports",
+    "description": "Relaxed defender pursuit speed for mastering pass timing.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+Rookie+Camp&variant=retro-bowl-rookie&speed=0.85&size=0&color=%2310B981&mode=normal&target=0\" title=\"Retro Bowl: Rookie Camp\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cfb-27-sugar-bowl",
+    "title": "CFB 27: Sugar Bowl Playoff",
+    "category": "Sports",
+    "description": "Semifinal playoff clash against relentless linebackers.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=CFB+27%3A+Sugar+Bowl+Playoff&variant=cfb-27-sugar-bowl&speed=1.25&size=0&color=%23F59E0B&mode=heisman&target=0\" title=\"CFB 27: Sugar Bowl Playoff\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "retro-bowl-overtime",
+    "title": "Retro Bowl: Blizzard Final",
+    "category": "Sports",
+    "description": "6-defender snowstorm championship showdown.",
+    "controls": "Click Pass / Arrows Run",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=football&title=Retro+Bowl%3A+Blizzard+Final&variant=retro-bowl-overtime&speed=1.2&size=0&color=%2338BDF8&mode=snow&target=0\" title=\"Retro Bowl: Blizzard Final\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "football-bros",
+    "title": "Football Bros",
+    "category": "Sports",
+    "description": "Fast-paced arcade American football with big plays, tackles, and online or local 2-player matchups.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://footballbros.io/\" title=\"Football Bros\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "kart-bros",
+    "title": "Kart Bros",
+    "category": "Racing",
+    "description": "Drift around tight corners, grab power-ups, and race friends in chaotic arcade kart battles.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "/src/assets/images/cover_kart_bros_1796269875757.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://kartbros.io/\" title=\"Kart Bros\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "bonk-io",
+    "title": "Bonk.io",
+    "category": "Multiplayer",
+    "description": "Physics-based multiplayer arena game where you push rivals off custom obstacle maps.",
+    "controls": "Arrow Keys + X",
+    "coverImage": "/src/assets/images/cover_bonk_io_1796269876168.jpg",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://bonk.io/\" title=\"Bonk.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "basket-bros",
+    "title": "Basket Bros",
+    "category": "Sports",
+    "description": "High-flying 1v1 arcade basketball featuring dunks, blocks, and unlockable characters.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"https://basketbros.io/\" title=\"Basket Bros\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "baseball-bros",
+    "title": "Baseball Bros",
+    "category": "Sports",
+    "description": "Step up to the plate for quick arcade innings, home runs, and fast pitching duels.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://baseballbros.io/\" title=\"Baseball Bros\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "soccer-bros",
+    "title": "Soccer Bros",
+    "category": "Sports",
+    "description": "Dash, slide-tackle, and score goals in 1v1 arcade soccer matches online or locally.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://soccerbros.gg/\" title=\"Soccer Bros\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "smash-karts",
+    "title": "Smash Karts",
+    "category": "Racing",
+    "description": "3D multiplayer kart combat arena packed with rockets, mines, and rapid-fire power-ups.",
+    "controls": "WASD / Arrows + Space",
+    "coverImage": "/src/assets/images/cover_kart_bros_1796269875757.jpg",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"https://smashkarts.io/\" title=\"Smash Karts\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "shell-shockers",
+    "title": "Shell Shockers",
+    "category": "Multiplayer",
+    "description": "Online multiplayer egg shooter with team modes, loadouts, and fast arena maps.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://shellshock.io/\" title=\"Shell Shockers\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "krunker-io",
+    "title": "Krunker.io",
+    "category": "Multiplayer",
+    "description": "High-speed voxel first-person shooter with custom lobbies, movement tech, and classes.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://krunker.io/\" title=\"Krunker.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "slither-io",
+    "title": "Slither.io",
+    "category": "Multiplayer",
+    "description": "Grow longer by eating glowing pellets and outmaneuvering rival snakes in real time.",
+    "controls": "Mouse + Click Boost",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://slither.io/\" title=\"Slither.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "diep-io",
+    "title": "Diep.io",
+    "category": "Multiplayer",
+    "description": "Upgrade your geometric tank, destroy shapes, and battle other players in an open arena.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://diep.io/\" title=\"Diep.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "tetr-io",
+    "title": "TETR.IO",
+    "category": "Puzzle",
+    "description": "Competitive modern stacker with versus multiplayer, sprint leaderboards, and custom rooms.",
+    "controls": "Arrows + Space + Z/X",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"https://tetr.io/\" title=\"TETR.IO\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "skribbl-io",
+    "title": "Skribbl.io",
+    "category": "Multiplayer",
+    "description": "Multiplayer drawing and word-guessing party game with private and public rooms.",
+    "controls": "Mouse + Keyboard",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://skribbl.io/\" title=\"Skribbl.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "narrow-one",
+    "title": "Narrow.One",
+    "category": "Multiplayer",
+    "description": "Fast-paced medieval archery capture-the-flag across castles, bridges, and rooftops.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://narrow.one/\" title=\"Narrow.One\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "kirka-io",
+    "title": "Kirka.io",
+    "category": "Multiplayer",
+    "description": "Voxel online FPS featuring parkour movement, ranked matches, and custom weapon skins.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://kirka.io/\" title=\"Kirka.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "deadshot-io",
+    "title": "Deadshot.io",
+    "category": "Multiplayer",
+    "description": "Tactical browser FPS with quick matchmaking, crisp hitboxes, and varied arena maps.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"https://deadshot.io/\" title=\"Deadshot.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "kour-io",
+    "title": "Kour.io",
+    "category": "Multiplayer",
+    "description": "Arcade multiplayer shooter with multiple classes, killstreaks, and instant browser play.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://kour.io/\" title=\"Kour.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "voxiom-io",
+    "title": "Voxiom.io",
+    "category": "Multiplayer",
+    "description": "Destructible voxel battle royale combining crafting, mining, and tactical gunplay.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://voxiom.io/\" title=\"Voxiom.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "ev-io",
+    "title": "Ev.io",
+    "category": "Multiplayer",
+    "description": "Sci-fi futuristic arena shooter with double-jumps, teleport abilities, and fast rounds.",
+    "controls": "WASD + Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://ev.io/\" title=\"Ev.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "yohoho-io",
+    "title": "YoHoHo.io",
+    "category": "Multiplayer",
+    "description": "Pirate battle royale on shrinking tropical islands—collect doubloons and outlast rivals.",
+    "controls": "Mouse + Click Dash",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"https://yohoho.io/\" title=\"YoHoHo.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "deeeep-io",
+    "title": "Deeeep.io",
+    "category": "Multiplayer",
+    "description": "Evolve from a tiny fish into apex ocean predators across arctic, reef, and abyss biomes.",
+    "controls": "Mouse + Click Boost",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://deeeep.io/\" title=\"Deeeep.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "mope-io",
+    "title": "Mope.io",
+    "category": "Multiplayer",
+    "description": "Food-chain survival arena where every animal unlocks unique hunting and escape abilities.",
+    "controls": "Mouse + Click Sprint",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://mope.io/\" title=\"Mope.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hole-io",
+    "title": "Hole.io",
+    "category": "Arcade",
+    "description": "Swallow street props, cars, and rival players to grow the largest black hole in the city.",
+    "controls": "Mouse / WASD",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"https://holeio.com/\" title=\"Hole.io\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "category": "Puzzle",
+    "description": "Rotate the central hexagon to catch falling colored bars and match three or more of the same hue.",
+    "controls": "Left & Right Arrows",
+    "coverImage": "/src/assets/images/cover_hextris_1796268904211.jpg",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"https://hextris.github.io/hextris/\" title=\"Hextris\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "astray",
+    "title": "Astray Labyrinth",
+    "category": "Maze",
+    "description": "Guide a metallic sphere through multi-level 3D isometric labyrinth corridors to reach the exit.",
+    "controls": "Arrow Keys / WASD",
+    "coverImage": "/src/assets/images/cover_maze_1796268905440.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"https://wwwtyro.github.io/Astray/\" title=\"Astray Labyrinth\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "clumsy-bird",
+    "title": "Clumsy Bird",
+    "category": "Arcade",
+    "description": "Time each flap carefully to weave between columns and set a new distance record.",
+    "controls": "Spacebar / Click",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"https://ellisonleao.github.io/clumsy-bird/\" title=\"Clumsy Bird\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "emerald-snake",
+    "title": "Emerald Snake",
+    "category": "Arcade",
+    "description": "Classic 20x20 grid serpent arcade challenge.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "/src/assets/images/cover_snake_1796268905922.jpg",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Emerald+Snake&variant=emerald-snake&speed=1&size=20&color=%2310B981&mode=walls&target=0\" title=\"Emerald Snake\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "warp-viper",
+    "title": "Warp Viper",
+    "category": "Arcade",
+    "description": "Screen-wrapping borders let your serpent loop edge-to-edge.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Warp+Viper&variant=warp-viper&speed=1.1&size=20&color=%2338BDF8&mode=wrap&target=0\" title=\"Warp Viper\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-cobra",
+    "title": "Hyper Cobra",
+    "category": "Arcade",
+    "description": "High-velocity serpent mode tuned for fast reflexes.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Hyper+Cobra&variant=hyper-cobra&speed=1.5&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Hyper Cobra\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "bunker-python",
+    "title": "Bunker Python",
+    "category": "Arcade",
+    "description": "Navigate around fixed concrete barriers inside the arena.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Bunker+Python&variant=bunker-python&speed=1&size=20&color=%23EA580C&mode=obstacles&target=0\" title=\"Bunker Python\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "micro-mamba",
+    "title": "Micro Mamba",
+    "category": "Arcade",
+    "description": "Tight 14x14 arena where every turn matters.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Micro+Mamba&variant=micro-mamba&speed=1&size=14&color=%2310B981&mode=walls&target=0\" title=\"Micro Mamba\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "mega-anaconda",
+    "title": "Mega Anaconda",
+    "category": "Arcade",
+    "description": "Expansive 26x26 grid built for marathon length runs.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Mega+Anaconda&variant=mega-anaconda&speed=1.2&size=26&color=%23A855F7&mode=walls&target=0\" title=\"Mega Anaconda\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "portal-serpent",
+    "title": "Portal Serpent",
+    "category": "Arcade",
+    "description": "Fast wraparound grid with rapid-fire orb pickups.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Portal+Serpent&variant=portal-serpent&speed=1.4&size=18&color=%2338BDF8&mode=wrap&target=0\" title=\"Portal Serpent\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "vault-adder",
+    "title": "Vault Adder",
+    "category": "Arcade",
+    "description": "High-speed obstacle maze requiring razor-sharp turns.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Vault+Adder&variant=vault-adder&speed=1.35&size=22&color=%23EF4444&mode=obstacles&target=0\" title=\"Vault Adder\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chill-worm",
+    "title": "Chill Worm",
+    "category": "Arcade",
+    "description": "Relaxed pace classic snake on a roomy 22x22 board.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Chill+Worm&variant=chill-worm&speed=0.8&size=22&color=%2310B981&mode=wrap&target=0\" title=\"Chill Worm\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "blitz-taipan",
+    "title": "Blitz Taipan",
+    "category": "Arcade",
+    "description": "Extreme 1.75x tempo survival challenge.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Blitz+Taipan&variant=blitz-taipan&speed=1.75&size=20&color=%23F59E0B&mode=walls&target=0\" title=\"Blitz Taipan\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "fortress-boa",
+    "title": "Fortress Boa",
+    "category": "Arcade",
+    "description": "Compact 16x16 obstacle grid with corner bunkers.",
+    "controls": "Arrows / WASD / D-Pad",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=snake&title=Fortress+Boa&variant=fortress-boa&speed=1.1&size=16&color=%2338BDF8&mode=obstacles&target=0\" title=\"Fortress Boa\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "description": "Slide numbered tiles across the 4x4 grid to reach 2048.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "/src/assets/images/cover_2048_1796268905303.jpg",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=2048&variant=2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"2048\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "2048-blitz-3x3",
+    "title": "1024 Mini Grid",
+    "category": "Puzzle",
+    "description": "Compact 3x3 sliding tile board with a 1024 target.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=1024+Mini+Grid&variant=2048-blitz-3x3&speed=1&size=3&color=%2338BDF8&mode=classic&target=512\" title=\"1024 Mini Grid\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "4096-colossus",
+    "title": "4096 Colossus",
+    "category": "Puzzle",
+    "description": "Expanded 5x5 grid aiming for the 4096 mega tile.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=4096+Colossus&variant=4096-colossus&speed=1&size=5&color=%23A855F7&mode=classic&target=4096\" title=\"4096 Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "double-drop-2048",
+    "title": "Double Drop 2048",
+    "category": "Puzzle",
+    "description": "Two new tiles spawn per turn on a 5x5 tactical grid.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Double+Drop+2048&variant=double-drop-2048&speed=1&size=5&color=%23EA580C&mode=double-spawn&target=2048\" title=\"Double Drop 2048\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sprint-1024",
+    "title": "Sprint 1024",
+    "category": "Puzzle",
+    "description": "Quick 4x4 match targeting the 1024 tile.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Sprint+1024&variant=sprint-1024&speed=1&size=4&color=%2310B981&mode=classic&target=1024\" title=\"Sprint 1024\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "titan-8192",
+    "title": "Titan 4096",
+    "category": "Puzzle",
+    "description": "Deep 5x5 endurance puzzle for high-score chasers.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Titan+4096&variant=titan-8192&speed=1&size=5&color=%23F59E0B&mode=classic&target=4096\" title=\"Titan 4096\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pocket-256",
+    "title": "Pocket 256",
+    "category": "Puzzle",
+    "description": "Snappy 3x3 warmup puzzle targeting 256.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Pocket+256&variant=pocket-256&speed=1&size=3&color=%2338BDF8&mode=classic&target=256\" title=\"Pocket 256\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chaos-merge",
+    "title": "Chaos Merge",
+    "category": "Puzzle",
+    "description": "4x4 double-spawn challenge where space fills fast.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Chaos+Merge&variant=chaos-merge&speed=1&size=4&color=%23EF4444&mode=double-spawn&target=1024\" title=\"Chaos Merge\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "grand-matrix",
+    "title": "Grand Matrix 6x6",
+    "category": "Puzzle",
+    "description": "Huge 6x6 board for long strategic chain merges.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Grand+Matrix+6x6&variant=grand-matrix&speed=1&size=6&color=%2310B981&mode=classic&target=4096\" title=\"Grand Matrix 6x6\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "amber-stack-2048",
+    "title": "Amber Stack 2048",
+    "category": "Puzzle",
+    "description": "Standard 4x4 layout tuned for streak practice.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Amber+Stack+2048&variant=amber-stack-2048&speed=1&size=4&color=%23F59E0B&mode=classic&target=2048\" title=\"Amber Stack 2048\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "twin-grid-5x5",
+    "title": "Twin Grid 5x5",
+    "category": "Puzzle",
+    "description": "Balanced 5x5 board with double-tile spawns.",
+    "controls": "Arrows / WASD / Swipe",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=puzzle2048&title=Twin+Grid+5x5&variant=twin-grid-5x5&speed=1&size=5&color=%2338BDF8&mode=double-spawn&target=4096\" title=\"Twin Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "geometric-breaker",
+    "title": "Geometric Breaker",
+    "category": "Arcade",
+    "description": "Deflect the energy sphere to shatter rows of bricks.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "/src/assets/images/cover_breaker_1796268905383.jpg",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Geometric+Breaker&variant=geometric-breaker&speed=1&size=5&color=%23EA580C&mode=classic&target=0\" title=\"Geometric Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-paddle",
+    "title": "Hyper Breaker",
+    "category": "Arcade",
+    "description": "High-speed ball physics with fast ricochet angles.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Hyper+Breaker&variant=hyper-paddle&speed=1.4&size=5&color=%23F59E0B&mode=classic&target=0\" title=\"Hyper Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "razor-paddle",
+    "title": "Razor Paddle",
+    "category": "Arcade",
+    "description": "Narrow precision paddle built for expert deflection.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Razor+Paddle&variant=razor-paddle&speed=1.15&size=5&color=%23EF4444&mode=narrow&target=0\" title=\"Razor Paddle\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "iron-wall-breaker",
+    "title": "Iron Wall Breaker",
+    "category": "Arcade",
+    "description": "Armored top-row blocks require two hits to crack.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Iron+Wall+Breaker&variant=iron-wall-breaker&speed=1.05&size=6&color=%2338BDF8&mode=armored&target=0\" title=\"Iron Wall Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "wide-shield-break",
+    "title": "Wide Shield Breaker",
+    "category": "Arcade",
+    "description": "Extra-wide paddle against a dense 6-row wall.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Wide+Shield+Breaker&variant=wide-shield-break&speed=1.1&size=6&color=%2310B981&mode=wide&target=0\" title=\"Wide Shield Breaker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-ricochet",
+    "title": "Turbo Ricochet",
+    "category": "Arcade",
+    "description": "1.6x ball velocity across a compact 4-row stage.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Turbo+Ricochet&variant=turbo-ricochet&speed=1.6&size=4&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Ricochet\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "citadel-smash",
+    "title": "Citadel Smash",
+    "category": "Arcade",
+    "description": "Armored blocks combined with a narrow precision paddle.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Citadel+Smash&variant=citadel-smash&speed=1.2&size=5&color=%23A855F7&mode=armored&target=0\" title=\"Citadel Smash\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chill-bricks",
+    "title": "Chill Bricks",
+    "category": "Arcade",
+    "description": "Relaxed brick-breaking rhythm with a generous paddle.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Chill+Bricks&variant=chill-bricks&speed=0.85&size=4&color=%2338BDF8&mode=wide&target=0\" title=\"Chill Bricks\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "tower-demolition",
+    "title": "Tower Demolition",
+    "category": "Arcade",
+    "description": "Tall 7-row brick fortress ready to clear.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Tower+Demolition&variant=tower-demolition&speed=1.1&size=7&color=%23EA580C&mode=classic&target=0\" title=\"Tower Demolition\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "laser-bounce",
+    "title": "Laser Bounce",
+    "category": "Arcade",
+    "description": "Crisp high-tempo arcade wall smasher.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Laser+Bounce&variant=laser-bounce&speed=1.35&size=5&color=%2310B981&mode=narrow&target=0\" title=\"Laser Bounce\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "fortified-grid",
+    "title": "Fortified Grid",
+    "category": "Arcade",
+    "description": "Heavy armored blocks at rapid 1.3x ball speed.",
+    "controls": "Mouse / Touch / A & D",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=breaker&title=Fortified+Grid&variant=fortified-grid&speed=1.3&size=6&color=%23F59E0B&mode=armored&target=0\" title=\"Fortified Grid\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "category": "Strategy",
+    "description": "Clear every safe cell on the 9x9 minefield using clues.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Minesweeper&variant=minesweeper&speed=1&size=9&color=%23F59E0B&mode=normal&target=10\" title=\"Minesweeper\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "minefield-rookie",
+    "title": "Minefield 8x8",
+    "category": "Strategy",
+    "description": "Beginner 8x8 grid with 8 hidden mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Minefield+8x8&variant=minefield-rookie&speed=1&size=8&color=%2310B981&mode=normal&target=8\" title=\"Minefield 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "minefield-pro",
+    "title": "Tactical Sweep 11x11",
+    "category": "Strategy",
+    "description": "Larger 11x11 board packed with 20 mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Tactical+Sweep+11x11&variant=minefield-pro&speed=1&size=11&color=%2338BDF8&mode=normal&target=20\" title=\"Tactical Sweep 11x11\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "danger-zone-9x9",
+    "title": "Danger Zone 9x9",
+    "category": "Strategy",
+    "description": "High-density 9x9 minefield holding 16 mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Danger+Zone+9x9&variant=danger-zone-9x9&speed=1&size=9&color=%23EF4444&mode=normal&target=16\" title=\"Danger Zone 9x9\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sector-12",
+    "title": "Sector 12x12",
+    "category": "Strategy",
+    "description": "Expansive 12x12 grid with 24 tactical mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Sector+12x12&variant=sector-12&speed=1&size=12&color=%23A855F7&mode=normal&target=24\" title=\"Sector 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "mini-sweep-7",
+    "title": "Quick Sweep 7x7",
+    "category": "Strategy",
+    "description": "Rapid 7x7 puzzle with 7 mines for short breaks.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Quick+Sweep+7x7&variant=mini-sweep-7&speed=1&size=7&color=%2310B981&mode=normal&target=7\" title=\"Quick Sweep 7x7\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "omega-grid-13",
+    "title": "Omega Grid 13x13",
+    "category": "Strategy",
+    "description": "Deep 13x13 strategy board with 30 mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Omega+Grid+13x13&variant=omega-grid-13&speed=1&size=13&color=%23F59E0B&mode=normal&target=30\" title=\"Omega Grid 13x13\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "iron-bunker-10",
+    "title": "Iron Bunker 10x10",
+    "category": "Strategy",
+    "description": "Balanced 10x10 clearance operation with 15 mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Iron+Bunker+10x10&variant=iron-bunker-10&speed=1&size=10&color=%2338BDF8&mode=normal&target=15\" title=\"Iron Bunker 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "razor-sweep-10",
+    "title": "Razor Sweep 10x10",
+    "category": "Strategy",
+    "description": "Dense 22-mine 10x10 board for careful logic.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Razor+Sweep+10x10&variant=razor-sweep-10&speed=1&size=10&color=%23EA580C&mode=normal&target=22\" title=\"Razor Sweep 10x10\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "radar-sweep-12",
+    "title": "Radar Sweep 12x12",
+    "category": "Strategy",
+    "description": "Classic logic challenge with 18 mines across 144 tiles.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Radar+Sweep+12x12&variant=radar-sweep-12&speed=1&size=12&color=%2310B981&mode=normal&target=18\" title=\"Radar Sweep 12x12\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "vault-sweep-8",
+    "title": "Vault Sweep 8x8",
+    "category": "Strategy",
+    "description": "Compact 8x8 minefield with 12 tricky mines.",
+    "controls": "Left Reveal / Right Flag",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=minesweeper&title=Vault+Sweep+8x8&variant=vault-sweep-8&speed=1&size=8&color=%23F59E0B&mode=normal&target=12\" title=\"Vault Sweep 8x8\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "memory-match",
+    "title": "Signal Match",
+    "category": "Puzzle",
+    "description": "Flip geometric tiles and pair 8 matching emblems.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Signal+Match&variant=memory-match&speed=1&size=16&color=%2338BDF8&mode=normal&target=0\" title=\"Signal Match\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "quick-pairs-12",
+    "title": "Quick Pairs 12",
+    "category": "Puzzle",
+    "description": "Fast 6-pair memory warmup grid.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Quick+Pairs+12&variant=quick-pairs-12&speed=1&size=12&color=%2310B981&mode=normal&target=0\" title=\"Quick Pairs 12\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "master-deck-24",
+    "title": "Master Deck 24",
+    "category": "Puzzle",
+    "description": "Full 24-card 6x4 memory board with 12 pairs.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Master+Deck+24&variant=master-deck-24&speed=1&size=24&color=%23F59E0B&mode=normal&target=0\" title=\"Master Deck 24\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "glyph-flip-20",
+    "title": "Glyph Flip 20",
+    "category": "Puzzle",
+    "description": "10-pair symbol matching memory challenge.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Glyph+Flip+20&variant=glyph-flip-20&speed=1&size=20&color=%23A855F7&mode=normal&target=0\" title=\"Glyph Flip 20\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "radar-pairs-16",
+    "title": "Radar Pairs 16",
+    "category": "Puzzle",
+    "description": "Classic 4x4 concentration board.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Radar+Pairs+16&variant=radar-pairs-16&speed=1&size=16&color=%23EA580C&mode=normal&target=0\" title=\"Radar Pairs 16\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "prism-pairs-24",
+    "title": "Prism Pairs 24",
+    "category": "Puzzle",
+    "description": "Test your recall across 24 geometric tiles.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Prism+Pairs+24&variant=prism-pairs-24&speed=1&size=24&color=%2338BDF8&mode=normal&target=0\" title=\"Prism Pairs 24\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sprint-match-12",
+    "title": "Sprint Match 12",
+    "category": "Puzzle",
+    "description": "Short 4x3 deck built for lowest-move records.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Sprint+Match+12&variant=sprint-match-12&speed=1&size=12&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Match 12\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "echo-cards-20",
+    "title": "Echo Cards 20",
+    "category": "Puzzle",
+    "description": "20-tile precision matching puzzle.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Echo+Cards+20&variant=echo-cards-20&speed=1&size=20&color=%2310B981&mode=normal&target=0\" title=\"Echo Cards 20\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cipher-grid-16",
+    "title": "Cipher Grid 16",
+    "category": "Puzzle",
+    "description": "Clean 16-card tactical memory test.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Cipher+Grid+16&variant=cipher-grid-16&speed=1&size=16&color=%23EF4444&mode=normal&target=0\" title=\"Cipher Grid 16\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "apex-memory-24",
+    "title": "Apex Memory 24",
+    "category": "Puzzle",
+    "description": "12-pair endurance memory matrix.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Apex+Memory+24&variant=apex-memory-24&speed=1&size=24&color=%2310B981&mode=normal&target=0\" title=\"Apex Memory 24\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pulse-pairs-20",
+    "title": "Pulse Pairs 20",
+    "category": "Puzzle",
+    "description": "Sharpen pattern recall across 10 symbol pairs.",
+    "controls": "Click / Tap Cards",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=memory&title=Pulse+Pairs+20&variant=pulse-pairs-20&speed=1&size=20&color=%2338BDF8&mode=normal&target=0\" title=\"Pulse Pairs 20\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "classic-15-puzzle",
+    "title": "15-Tile Classic",
+    "category": "Puzzle",
+    "description": "Reorder scrambled numbers 1 through 15 on a 4x4 board.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=15-Tile+Classic&variant=classic-15-puzzle&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"15-Tile Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "mini-8-slider",
+    "title": "8-Tile Pocket",
+    "category": "Puzzle",
+    "description": "Quick 3x3 sliding puzzle great for speedruns.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=8-Tile+Pocket&variant=mini-8-slider&speed=1&size=3&color=%2310B981&mode=normal&target=0\" title=\"8-Tile Pocket\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "giant-24-slider",
+    "title": "24-Tile Colossus",
+    "category": "Puzzle",
+    "description": "Challenging 5x5 sliding tile grid.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=24-Tile+Colossus&variant=giant-24-slider&speed=1&size=5&color=%2338BDF8&mode=normal&target=0\" title=\"24-Tile Colossus\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chrono-slider-4",
+    "title": "Chrono Slider 4x4",
+    "category": "Puzzle",
+    "description": "Solve the 15-tile scramble in as few moves as possible.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Chrono+Slider+4x4&variant=chrono-slider-4&speed=1&size=4&color=%23A855F7&mode=normal&target=0\" title=\"Chrono Slider 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pocket-shift-3",
+    "title": "Pocket Shift 3x3",
+    "category": "Puzzle",
+    "description": "Compact 8-number brainteaser.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Pocket+Shift+3x3&variant=pocket-shift-3&speed=1&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Pocket Shift 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "matrix-25-shift",
+    "title": "Matrix Shift 5x5",
+    "category": "Puzzle",
+    "description": "24 sliding blocks on a sleek 5x5 grid.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Matrix+Shift+5x5&variant=matrix-25-shift&speed=1&size=5&color=%2310B981&mode=normal&target=0\" title=\"Matrix Shift 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "amber-order-4",
+    "title": "Amber Order 4x4",
+    "category": "Puzzle",
+    "description": "Traditional 4x4 number grid restoration.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Amber+Order+4x4&variant=amber-order-4&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Amber Order 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "quad-shift-4",
+    "title": "Quad Shift 4x4",
+    "category": "Puzzle",
+    "description": "Clean 15-piece sliding block puzzle.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Quad+Shift+4x4&variant=quad-shift-4&speed=1&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Quad Shift 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "nano-slider-3",
+    "title": "Nano Slider 3x3",
+    "category": "Puzzle",
+    "description": "Fast 3x3 warm-up puzzle.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Nano+Slider+3x3&variant=nano-slider-3&speed=1&size=3&color=%23EF4444&mode=normal&target=0\" title=\"Nano Slider 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "titan-slider-5",
+    "title": "Titan Slider 5x5",
+    "category": "Puzzle",
+    "description": "Master-level 24-tile rearrangement puzzle.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Titan+Slider+5x5&variant=titan-slider-5&speed=1&size=5&color=%23F59E0B&mode=normal&target=0\" title=\"Titan Slider 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "vault-tiles-4",
+    "title": "Vault Tiles 4x4",
+    "category": "Puzzle",
+    "description": "Align every numbered tile back in order.",
+    "controls": "Click / Tap Tiles",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=sliding&title=Vault+Tiles+4x4&variant=vault-tiles-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Vault Tiles 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cyber-pong",
+    "title": "Table Pong Classic",
+    "category": "Sports",
+    "description": "First to 7 points against a balanced arcade CPU.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Table+Pong+Classic&variant=cyber-pong&speed=1&size=74&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Table Pong Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pong-2p-duel",
+    "title": "Pong 2-Player Duel",
+    "category": "Sports",
+    "description": "Local 2-player head-to-head paddle match on one keyboard.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Pong+2-Player+Duel&variant=pong-2p-duel&speed=1.1&size=74&color=%23F59E0B&mode=two-player&target=7\" title=\"Pong 2-Player Duel\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pong-hard-ai",
+    "title": "Pro AI Pong",
+    "category": "Sports",
+    "description": "Face a sharper CPU opponent with faster rallies.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Pro+AI+Pong&variant=pong-hard-ai&speed=1.25&size=68&color=%23EF4444&mode=ai-hard&target=7\" title=\"Pro AI Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-rally-pong",
+    "title": "Hyper Rally Pong",
+    "category": "Sports",
+    "description": "Turbo 1.5x ball velocity up to 11 points.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Hyper+Rally+Pong&variant=hyper-rally-pong&speed=1.5&size=70&color=%2310B981&mode=ai-hard&target=11\" title=\"Hyper Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "micro-paddle-pong",
+    "title": "Micro Paddle Pong",
+    "category": "Sports",
+    "description": "Tiny 48px paddles demand pinpoint deflection.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Micro+Paddle+Pong&variant=micro-paddle-pong&speed=1.15&size=48&color=%23A855F7&mode=ai-easy&target=5\" title=\"Micro Paddle Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pong-2p-blitz",
+    "title": "2P Blitz Pong",
+    "category": "Sports",
+    "description": "Fast 5-point local 2-player showdown.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=2P+Blitz+Pong&variant=pong-2p-blitz&speed=1.4&size=66&color=%23EA580C&mode=two-player&target=5\" title=\"2P Blitz Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "grand-master-pong",
+    "title": "Grandmaster Pong",
+    "category": "Sports",
+    "description": "Beat the pro CPU in a 9-point championship set.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Grandmaster+Pong&variant=grand-master-pong&speed=1.35&size=64&color=%23F59E0B&mode=ai-pro&target=9\" title=\"Grandmaster Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chill-rally-pong",
+    "title": "Chill Rally Pong",
+    "category": "Sports",
+    "description": "Smooth, forgiving paddles for long rallies.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Chill+Rally+Pong&variant=chill-rally-pong&speed=0.85&size=94&color=%2338BDF8&mode=ai-easy&target=7\" title=\"Chill Rally Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "marathon-pong-15",
+    "title": "Marathon Pong 15",
+    "category": "Sports",
+    "description": "Extended 15-point match against Hard AI.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Marathon+Pong+15&variant=marathon-pong-15&speed=1.2&size=72&color=%2310B981&mode=ai-hard&target=15\" title=\"Marathon Pong 15\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "duel-2p-pro",
+    "title": "2P Arena Pong",
+    "category": "Sports",
+    "description": "Competitive 11-point local multiplayer table duel.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=2P+Arena+Pong&variant=duel-2p-pro&speed=1.25&size=62&color=%2338BDF8&mode=two-player&target=11\" title=\"2P Arena Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sonic-bounce-pong",
+    "title": "Sonic Bounce Pong",
+    "category": "Sports",
+    "description": "Extreme 1.65x ball speed vs Pro CPU.",
+    "controls": "Mouse / W & S / Arrows",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=pong&title=Sonic+Bounce+Pong&variant=sonic-bounce-pong&speed=1.65&size=68&color=%23EF4444&mode=ai-pro&target=7\" title=\"Sonic Bounce Pong\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sky-flapper",
+    "title": "Sky Flapper",
+    "category": "Arcade",
+    "description": "Time each hop to weave through vertical barrier gates.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Sky+Flapper&variant=sky-flapper&speed=1&size=0&color=%2310B981&mode=normal&target=0\" title=\"Sky Flapper\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "lunar-glider",
+    "title": "Lunar Glider",
+    "category": "Arcade",
+    "description": "Low-gravity moon physics let you float gently between gates.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Lunar+Glider&variant=lunar-glider&speed=1.05&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Lunar Glider\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-wing",
+    "title": "Turbo Wing",
+    "category": "Arcade",
+    "description": "High-speed horizontal flight requiring rapid timing.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Turbo+Wing&variant=turbo-wing&speed=1.45&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Wing\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "needle-flyer",
+    "title": "Needle Flyer",
+    "category": "Arcade",
+    "description": "Narrow gate gaps test razor-thin precision.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Needle+Flyer&variant=needle-flyer&speed=1.1&size=0&color=%23EF4444&mode=tight&target=0\" title=\"Needle Flyer\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "heavy-jet",
+    "title": "Heavy Jet Hop",
+    "category": "Arcade",
+    "description": "High-gravity thruster drops fast between clicks.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Heavy+Jet+Hop&variant=heavy-jet&speed=1.15&size=0&color=%23EA580C&mode=heavy&target=0\" title=\"Heavy Jet Hop\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "orbit-hopper",
+    "title": "Orbit Hopper",
+    "category": "Arcade",
+    "description": "Fast moon-gravity run through deep space pylons.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Orbit+Hopper&variant=orbit-hopper&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Orbit Hopper\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "mach-dash",
+    "title": "Mach Dash",
+    "category": "Arcade",
+    "description": "Extreme 1.65x speed flight challenge.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Mach+Dash&variant=mach-dash&speed=1.65&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Mach Dash\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "canyon-thread",
+    "title": "Canyon Thread",
+    "category": "Arcade",
+    "description": "Tight gaps at brisk 1.3x cruising speed.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Canyon+Thread&variant=canyon-thread&speed=1.3&size=0&color=%2338BDF8&mode=tight&target=0\" title=\"Canyon Thread\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "feather-drift",
+    "title": "Feather Drift",
+    "category": "Arcade",
+    "description": "Gentle pacing for relaxed flight streaks.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Feather+Drift&variant=feather-drift&speed=0.85&size=0&color=%2310B981&mode=moon&target=0\" title=\"Feather Drift\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "iron-falcon",
+    "title": "Iron Falcon",
+    "category": "Arcade",
+    "description": "Heavy gravity coupled with tight gate clearances.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Iron+Falcon&variant=iron-falcon&speed=1.15&size=0&color=%23EF4444&mode=heavy&target=0\" title=\"Iron Falcon\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pixel-glide",
+    "title": "Pixel Glide",
+    "category": "Arcade",
+    "description": "Crisp arcade flight run at 1.2x tempo.",
+    "controls": "Space / Click / Tap",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=flappy&title=Pixel+Glide&variant=pixel-glide&speed=1.2&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Pixel Glide\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "star-vanguard",
+    "title": "Star Vanguard",
+    "category": "Action",
+    "description": "Blast waves of descending alien cruisers in deep space.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Star+Vanguard&variant=star-vanguard&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Star Vanguard\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "spread-nova",
+    "title": "Spread Nova",
+    "category": "Action",
+    "description": "Triple-beam spread cannon against fast enemy fleets.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Spread+Nova&variant=spread-nova&speed=1.15&size=0&color=%2338BDF8&mode=spread&target=0\" title=\"Spread Nova\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "rapid-laser-wing",
+    "title": "Rapid Laser Wing",
+    "category": "Action",
+    "description": "Overclocked rapid-fire blaster vs dense alien waves.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Rapid+Laser+Wing&variant=rapid-laser-wing&speed=1.2&size=0&color=%23F59E0B&mode=rapid&target=0\" title=\"Rapid Laser Wing\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "galactic-blitz",
+    "title": "Galactic Blitz",
+    "category": "Action",
+    "description": "1.45x enemy fleet speed for intense dodging.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Galactic+Blitz&variant=galactic-blitz&speed=1.45&size=0&color=%23EF4444&mode=rapid&target=0\" title=\"Galactic Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "void-defender",
+    "title": "Void Defender",
+    "category": "Action",
+    "description": "Classic wave shooter with steady escalation.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Void+Defender&variant=void-defender&speed=1.1&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Void Defender\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "tri-wing-strike",
+    "title": "Tri-Wing Strike",
+    "category": "Action",
+    "description": "Triple laser spread vs accelerated invaders.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Tri-Wing+Strike&variant=tri-wing-strike&speed=1.35&size=0&color=%23EA580C&mode=spread&target=0\" title=\"Tri-Wing Strike\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "orbital-guard",
+    "title": "Orbital Guard",
+    "category": "Action",
+    "description": "Hold the line against relentless alien volleys.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Orbital+Guard&variant=orbital-guard&speed=1.25&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orbital Guard\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pulse-interceptor",
+    "title": "Pulse Interceptor",
+    "category": "Action",
+    "description": "High-cadence blaster against nimble enemy squads.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Pulse+Interceptor&variant=pulse-interceptor&speed=1.3&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Pulse Interceptor\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "omega-fleet",
+    "title": "Omega Fleet",
+    "category": "Action",
+    "description": "High-speed 1.6x space combat challenge.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Omega+Fleet&variant=omega-fleet&speed=1.6&size=0&color=%23EF4444&mode=spread&target=0\" title=\"Omega Fleet\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "solar-ranger",
+    "title": "Solar Ranger",
+    "category": "Action",
+    "description": "Balanced space arcade shooter for wave streaks.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Solar+Ranger&variant=solar-ranger&speed=0.95&size=0&color=%23F59E0B&mode=spread&target=0\" title=\"Solar Ranger\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "comet-warden",
+    "title": "Comet Warden",
+    "category": "Action",
+    "description": "Rapid fire defense across escalating sectors.",
+    "controls": "A & D / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=shooter&title=Comet+Warden&variant=comet-warden&speed=1.4&size=0&color=%2338BDF8&mode=rapid&target=0\" title=\"Comet Warden\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "core-evader",
+    "title": "Core Evader",
+    "category": "Action",
+    "description": "Collect amber energy cores while dodging falling hazards.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Core+Evader&variant=core-evader&speed=1&size=0&color=%2338BDF8&mode=classic&target=0\" title=\"Core Evader\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "crossfire-arena",
+    "title": "Crossfire Arena",
+    "category": "Action",
+    "description": "Hazards fly both vertically and horizontally across the grid.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Crossfire+Arena&variant=crossfire-arena&speed=1.1&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Crossfire Arena\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "meteor-shower",
+    "title": "Meteor Shower",
+    "category": "Action",
+    "description": "Angled falling meteors rain diagonally from above.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Meteor+Shower&variant=meteor-shower&speed=1.2&size=0&color=%23F59E0B&mode=meteor&target=0\" title=\"Meteor Shower\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-evasion",
+    "title": "Hyper Evasion",
+    "category": "Action",
+    "description": "1.5x hazard velocity for pure reflex survival.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Hyper+Evasion&variant=hyper-evasion&speed=1.5&size=0&color=%2310B981&mode=classic&target=0\" title=\"Hyper Evasion\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "laser-matrix",
+    "title": "Laser Matrix",
+    "category": "Action",
+    "description": "Fast crossfire arena requiring tight circular dodging.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Laser+Matrix&variant=laser-matrix&speed=1.35&size=0&color=%23A855F7&mode=crossfire&target=0\" title=\"Laser Matrix\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "asteroid-storm",
+    "title": "Asteroid Storm",
+    "category": "Action",
+    "description": "Dense angled meteor barrages at 1.4x speed.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Asteroid+Storm&variant=asteroid-storm&speed=1.4&size=0&color=%23EA580C&mode=meteor&target=0\" title=\"Asteroid Storm\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "orb-collector",
+    "title": "Orb Collector",
+    "category": "Action",
+    "description": "Steady-paced arena run focused on snagging orbs.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Orb+Collector&variant=orb-collector&speed=0.9&size=0&color=%2310B981&mode=classic&target=0\" title=\"Orb Collector\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hazard-surge",
+    "title": "Hazard Surge",
+    "category": "Action",
+    "description": "Extreme 1.65x crossfire survival.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Hazard+Surge&variant=hazard-surge&speed=1.65&size=0&color=%23EF4444&mode=crossfire&target=0\" title=\"Hazard Surge\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "comet-dodge",
+    "title": "Comet Dodge",
+    "category": "Action",
+    "description": "Diagonal space debris rain at crisp speed.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Comet+Dodge&variant=comet-dodge&speed=1.25&size=0&color=%2338BDF8&mode=meteor&target=0\" title=\"Comet Dodge\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "reactor-dash",
+    "title": "Reactor Dash",
+    "category": "Action",
+    "description": "Weave through multi-angle blocks in the reactor core.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Reactor+Dash&variant=reactor-dash&speed=1.3&size=0&color=%23F59E0B&mode=crossfire&target=0\" title=\"Reactor Dash\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pulse-survivor",
+    "title": "Pulse Survivor",
+    "category": "Action",
+    "description": "Endless high-speed dodge challenge.",
+    "controls": "WASD / Arrows / Mouse",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=dodge&title=Pulse+Survivor&variant=pulse-survivor&speed=1.45&size=0&color=%23A855F7&mode=classic&target=0\" title=\"Pulse Survivor\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "ridge-runner",
+    "title": "Ridge Runner",
+    "category": "Action",
+    "description": "Double-jump over red spikes and grab floating coins.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Ridge+Runner&variant=ridge-runner&speed=1&size=0&color=%2310B981&mode=classic&target=0\" title=\"Ridge Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "moon-jumper",
+    "title": "Moon Jumper",
+    "category": "Action",
+    "description": "Floaty lunar gravity extends every double jump.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Moon+Jumper&variant=moon-jumper&speed=1.1&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Moon Jumper\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-dasher",
+    "title": "Turbo Dasher",
+    "category": "Action",
+    "description": "High-speed endless runner at 1.4x pace.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Turbo+Dasher&variant=turbo-dasher&speed=1.4&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Turbo Dasher\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "skyline-sprint",
+    "title": "Skyline Sprint",
+    "category": "Action",
+    "description": "Crisp rooftop-style obstacle leaps and coin arcs.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Skyline+Sprint&variant=skyline-sprint&speed=1.2&size=0&color=%23EA580C&mode=classic&target=0\" title=\"Skyline Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "zero-g-sprint",
+    "title": "Zero-G Sprint",
+    "category": "Action",
+    "description": "Fast lunar jumps over tall obstacle spikes.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Zero-G+Sprint&variant=zero-g-sprint&speed=1.35&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Zero-G Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "volt-runner",
+    "title": "Volt Runner",
+    "category": "Action",
+    "description": "Electric 1.55x speed run for high distance scores.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Volt+Runner&variant=volt-runner&speed=1.55&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Volt Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "ember-stride",
+    "title": "Ember Stride",
+    "category": "Action",
+    "description": "Balanced hurdle jumper great for coin combos.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Ember+Stride&variant=ember-stride&speed=0.95&size=0&color=%23F59E0B&mode=classic&target=0\" title=\"Ember Stride\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "astro-leap",
+    "title": "Astro Leap",
+    "category": "Action",
+    "description": "Low-gravity hurdle dash at relaxed speed.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Astro+Leap&variant=astro-leap&speed=0.9&size=0&color=%2338BDF8&mode=moon&target=0\" title=\"Astro Leap\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "cyber-hurdles",
+    "title": "Cyber Hurdles",
+    "category": "Action",
+    "description": "Brisk 1.3x side-scrolling jumper.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Cyber+Hurdles&variant=cyber-hurdles&speed=1.3&size=0&color=%2310B981&mode=classic&target=0\" title=\"Cyber Hurdles\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "apex-stride",
+    "title": "Apex Stride",
+    "category": "Action",
+    "description": "1.65x ultra-fast obstacle dash.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Apex+Stride&variant=apex-stride&speed=1.65&size=0&color=%23EF4444&mode=classic&target=0\" title=\"Apex Stride\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "comet-runner",
+    "title": "Comet Runner",
+    "category": "Action",
+    "description": "High-speed low-gravity starfield runner.",
+    "controls": "Space / Up / Click",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=platformer&title=Comet+Runner&variant=comet-runner&speed=1.45&size=0&color=%23A855F7&mode=moon&target=0\" title=\"Comet Runner\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "midnight-highway",
+    "title": "Midnight Highway",
+    "category": "Racing",
+    "description": "Switch across 4 lanes to dodge traffic and grab fuel.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Midnight+Highway&variant=midnight-highway&speed=1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Midnight Highway\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "triple-lane-drift",
+    "title": "Triple Lane Drift",
+    "category": "Racing",
+    "description": "Tight 3-lane expressway where every shift counts.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Triple+Lane+Drift&variant=triple-lane-drift&speed=1.15&size=3&color=%2338BDF8&mode=normal&target=0\" title=\"Triple Lane Drift\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "five-lane-autobahn",
+    "title": "Five-Lane Autobahn",
+    "category": "Racing",
+    "description": "Wide 5-lane highway at high cruising velocity.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Five-Lane+Autobahn&variant=five-lane-autobahn&speed=1.25&size=5&color=%2310B981&mode=normal&target=0\" title=\"Five-Lane Autobahn\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "nitro-gt",
+    "title": "Nitro GT",
+    "category": "Racing",
+    "description": "1.5x turbo traffic dodging on a 4-lane circuit.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Nitro+GT&variant=nitro-gt&speed=1.5&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Nitro GT\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "street-rush-3",
+    "title": "Street Rush 3",
+    "category": "Racing",
+    "description": "Rapid 3-lane city sprint.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Street+Rush+3&variant=street-rush-3&speed=1.35&size=3&color=%23EA580C&mode=normal&target=0\" title=\"Street Rush 3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "super-speedway",
+    "title": "Super Speedway",
+    "category": "Racing",
+    "description": "5-lane speedway at 1.45x pace.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Super+Speedway&variant=super-speedway&speed=1.45&size=5&color=%23A855F7&mode=normal&target=0\" title=\"Super Speedway\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chill-cruise",
+    "title": "Sunset Cruise",
+    "category": "Racing",
+    "description": "Smooth 4-lane highway cruise at forgiving speed.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Sunset+Cruise&variant=chill-cruise&speed=0.85&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Sunset Cruise\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "apex-gp-4",
+    "title": "Apex GP",
+    "category": "Racing",
+    "description": "High-speed 1.65x reflex lane racer.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Apex+GP&variant=apex-gp-4&speed=1.65&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Apex GP\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "canyon-express",
+    "title": "Canyon Express",
+    "category": "Racing",
+    "description": "Fast 3-lane narrow pass.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Canyon+Express&variant=canyon-express&speed=1.4&size=3&color=%2310B981&mode=normal&target=0\" title=\"Canyon Express\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "metro-overdrive",
+    "title": "Metro Overdrive",
+    "category": "Racing",
+    "description": "5-lane urban traffic weave.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Metro+Overdrive&variant=metro-overdrive&speed=1.3&size=5&color=%23EF4444&mode=normal&target=0\" title=\"Metro Overdrive\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-sprint-4",
+    "title": "Turbo Sprint",
+    "category": "Racing",
+    "description": "Crisp 4-lane traffic dash at 1.25x speed.",
+    "controls": "Left & Right / Tap Lane",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=racer&title=Turbo+Sprint&variant=turbo-sprint-4&speed=1.25&size=4&color=%2338BDF8&mode=normal&target=0\" title=\"Turbo Sprint\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "block-stacker",
+    "title": "Block Stacker",
+    "category": "Puzzle",
+    "description": "Classic 10x20 falling block puzzle.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Block+Stacker&variant=block-stacker&speed=1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Block Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sprint-blocks",
+    "title": "Sprint Blocks",
+    "category": "Puzzle",
+    "description": "Faster 1.4x drop rate for quick line clears.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Sprint+Blocks&variant=sprint-blocks&speed=1.4&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Sprint Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-stack",
+    "title": "Hyper Stack",
+    "category": "Puzzle",
+    "description": "1.8x rapid gravity tetromino challenge.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Hyper+Stack&variant=hyper-stack&speed=1.8&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "zen-stacker",
+    "title": "Zen Stacker",
+    "category": "Puzzle",
+    "description": "Relaxed 0.75x fall speed for clean setups.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Zen+Stacker&variant=zen-stacker&speed=0.75&size=0&color=%2310B981&mode=normal&target=0\" title=\"Zen Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "neon-bricks-stack",
+    "title": "Reactor Stack",
+    "category": "Puzzle",
+    "description": "Crisp 1.25x falling blocks.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Reactor+Stack&variant=neon-bricks-stack&speed=1.25&size=0&color=%23A855F7&mode=normal&target=0\" title=\"Reactor Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "blitz-blocks",
+    "title": "Blitz Blocks",
+    "category": "Puzzle",
+    "description": "2.0x high-pressure stack survival.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Blitz+Blocks&variant=blitz-blocks&speed=2&size=0&color=%23EA580C&mode=normal&target=0\" title=\"Blitz Blocks\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "arcade-drops",
+    "title": "Arcade Drops",
+    "category": "Puzzle",
+    "description": "Standard arcade speed block stacker.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Arcade+Drops&variant=arcade-drops&speed=1.1&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Arcade Drops\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "marathon-stack",
+    "title": "Marathon Stack",
+    "category": "Puzzle",
+    "description": "Steady 0.9x pace built for high-score runs.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Marathon+Stack&variant=marathon-stack&speed=0.9&size=0&color=%2310B981&mode=normal&target=0\" title=\"Marathon Stack\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-fit",
+    "title": "Turbo Fit",
+    "category": "Puzzle",
+    "description": "1.6x speedy piece placement.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Turbo+Fit&variant=turbo-fit&speed=1.6&size=0&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Fit\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "matrix-drop",
+    "title": "Matrix Drop",
+    "category": "Puzzle",
+    "description": "1.3x rhythmic block clearing.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Matrix+Drop&variant=matrix-drop&speed=1.3&size=0&color=%2338BDF8&mode=normal&target=0\" title=\"Matrix Drop\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "omega-stacker",
+    "title": "Omega Stacker",
+    "category": "Puzzle",
+    "description": "2.2x extreme drop speed test.",
+    "controls": "Arrows / Space Drop",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=tetris&title=Omega+Stacker&variant=omega-stacker&speed=2.2&size=0&color=%23EF4444&mode=normal&target=0\" title=\"Omega Stacker\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "tic-tac-toe-ai",
+    "title": "Tic-Tac-Toe vs CPU",
+    "category": "Strategy",
+    "description": "Classic 3x3 strategy duel against a tactical CPU.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Tic-Tac-Toe+vs+CPU&variant=tic-tac-toe-ai&speed=1&size=3&color=%23F59E0B&mode=ai&target=0\" title=\"Tic-Tac-Toe vs CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "tic-tac-toe-2p",
+    "title": "Tic-Tac-Toe 2P",
+    "category": "Strategy",
+    "description": "Local pass-and-play 3x3 match.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Tic-Tac-Toe+2P&variant=tic-tac-toe-2p&speed=1&size=3&color=%2338BDF8&mode=two-player&target=0\" title=\"Tic-Tac-Toe 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "connect-4-grid-ai",
+    "title": "4x4 Grid Duel CPU",
+    "category": "Strategy",
+    "description": "Score 4-in-a-row on a 4x4 tactical board.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=4x4+Grid+Duel+CPU&variant=connect-4-grid-ai&speed=1&size=4&color=%2310B981&mode=ai&target=0\" title=\"4x4 Grid Duel CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "connect-4-grid-2p",
+    "title": "4x4 Grid Duel 2P",
+    "category": "Strategy",
+    "description": "2-player 4-in-a-row showdown on a 4x4 board.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=4x4+Grid+Duel+2P&variant=connect-4-grid-2p&speed=1&size=4&color=%23A855F7&mode=two-player&target=0\" title=\"4x4 Grid Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "gomoku-5x5-ai",
+    "title": "5x5 Tactics CPU",
+    "category": "Strategy",
+    "description": "Connect 4 across a wider 5x5 strategy grid.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=5x5+Tactics+CPU&variant=gomoku-5x5-ai&speed=1&size=5&color=%23EA580C&mode=ai&target=0\" title=\"5x5 Tactics CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "gomoku-5x5-2p",
+    "title": "5x5 Tactics 2P",
+    "category": "Strategy",
+    "description": "2-player 5x5 connect-four match.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=5x5+Tactics+2P&variant=gomoku-5x5-2p&speed=1&size=5&color=%2338BDF8&mode=two-player&target=0\" title=\"5x5 Tactics 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "arena-6x6-ai",
+    "title": "6x6 Grid Arena CPU",
+    "category": "Strategy",
+    "description": "Connect 4 in any direction on a 6x6 board.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=6x6+Grid+Arena+CPU&variant=arena-6x6-ai&speed=1&size=6&color=%2310B981&mode=ai&target=0\" title=\"6x6 Grid Arena CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "arena-6x6-2p",
+    "title": "6x6 Grid Arena 2P",
+    "category": "Strategy",
+    "description": "Local 2-player 6x6 board tactics.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=6x6+Grid+Arena+2P&variant=arena-6x6-2p&speed=1&size=6&color=%23F59E0B&mode=two-player&target=0\" title=\"6x6 Grid Arena 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "quick-x-o",
+    "title": "Quick X & O",
+    "category": "Strategy",
+    "description": "Fast 3x3 rematch board against CPU.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Quick+X+%26+O&variant=quick-x-o&speed=1&size=3&color=%23EF4444&mode=ai&target=0\" title=\"Quick X & O\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "quad-matrix-ai",
+    "title": "Quad Matrix CPU",
+    "category": "Strategy",
+    "description": "4x4 line-building duel.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Quad+Matrix+CPU&variant=quad-matrix-ai&speed=1&size=4&color=%2338BDF8&mode=ai&target=0\" title=\"Quad Matrix CPU\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "penta-duel-2p",
+    "title": "Penta Duel 2P",
+    "category": "Strategy",
+    "description": "Head-to-head 5x5 strategy game.",
+    "controls": "Click / Tap Grid",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=tictactoe&title=Penta+Duel+2P&variant=penta-duel-2p&speed=1&size=5&color=%2310B981&mode=two-player&target=0\" title=\"Penta Duel 2P\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "echo-pads-4",
+    "title": "Echo Pads Classic",
+    "category": "Puzzle",
+    "description": "Repeat the 4-pad light and sound sequence.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Echo+Pads+Classic&variant=echo-pads-4&speed=1&size=4&color=%2310B981&mode=normal&target=0\" title=\"Echo Pads Classic\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hex-echo-6",
+    "title": "Hex Echo 6-Pad",
+    "category": "Puzzle",
+    "description": "Expanded 6-pad memory sequence challenge.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Hex+Echo+6-Pad&variant=hex-echo-6&speed=1&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Hex Echo 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-echo-4",
+    "title": "Turbo Echo 4",
+    "category": "Puzzle",
+    "description": "1.45x fast-tempo 4-pad sequence recall.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Turbo+Echo+4&variant=turbo-echo-4&speed=1.45&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Turbo Echo 4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "blitz-echo-6",
+    "title": "Blitz Echo 6",
+    "category": "Puzzle",
+    "description": "Fast 6-pad pattern memorization.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Blitz+Echo+6&variant=blitz-echo-6&speed=1.4&size=6&color=%23EF4444&mode=normal&target=0\" title=\"Blitz Echo 6\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "zen-tones-4",
+    "title": "Zen Tones 4",
+    "category": "Puzzle",
+    "description": "Calm 0.8x pace for long memory streaks.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Zen+Tones+4&variant=zen-tones-4&speed=0.8&size=4&color=%2310B981&mode=normal&target=0\" title=\"Zen Tones 4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "synth-grid-6",
+    "title": "Synth Grid 6",
+    "category": "Puzzle",
+    "description": "Six musical tones in random order.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Synth+Grid+6&variant=synth-grid-6&speed=1.15&size=6&color=%23A855F7&mode=normal&target=0\" title=\"Synth Grid 6\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "pulse-recall-4",
+    "title": "Pulse Recall 4",
+    "category": "Puzzle",
+    "description": "Crisp 1.25x 4-button reflex memory.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Pulse+Recall+4&variant=pulse-recall-4&speed=1.25&size=4&color=%23EA580C&mode=normal&target=0\" title=\"Pulse Recall 4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sonic-6-pro",
+    "title": "Sonic 6 Pro",
+    "category": "Puzzle",
+    "description": "1.65x ultra-fast 6-pad recall test.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Sonic+6+Pro&variant=sonic-6-pro&speed=1.65&size=6&color=%2338BDF8&mode=normal&target=0\" title=\"Sonic 6 Pro\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "chord-memory-4",
+    "title": "Chord Memory 4",
+    "category": "Puzzle",
+    "description": "Standard 4-color sequence builder.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Chord+Memory+4&variant=chord-memory-4&speed=1.1&size=4&color=%23F59E0B&mode=normal&target=0\" title=\"Chord Memory 4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "prisma-6",
+    "title": "Prisma 6-Pad",
+    "category": "Puzzle",
+    "description": "Six-color tonal sequence game.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Prisma+6-Pad&variant=prisma-6&speed=0.9&size=6&color=%2310B981&mode=normal&target=0\" title=\"Prisma 6-Pad\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-simon-4",
+    "title": "Hyper Sequence 4",
+    "category": "Puzzle",
+    "description": "1.75x extreme speed memory test.",
+    "controls": "Click / Tap Pads",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=simon&title=Hyper+Sequence+4&variant=hyper-simon-4&speed=1.75&size=4&color=%23EF4444&mode=normal&target=0\" title=\"Hyper Sequence 4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "reflex-strike",
+    "title": "Reflex Strike 3x3",
+    "category": "Arcade",
+    "description": "Hit as many targets as possible in 30 seconds.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Reflex+Strike+3x3&variant=reflex-strike&speed=1&size=3&color=%23F59E0B&mode=classic&target=30\" title=\"Reflex Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "decoy-strike",
+    "title": "Decoy Strike 3x3",
+    "category": "Arcade",
+    "description": "Hit amber targets while skipping red X decoys.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Decoy+Strike+3x3&variant=decoy-strike&speed=1.1&size=3&color=%2310B981&mode=decoy&target=30\" title=\"Decoy Strike 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "quad-reflex-4",
+    "title": "Quad Reflex 4x4",
+    "category": "Arcade",
+    "description": "16-pad reflex grid for fast mouse aim.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Quad+Reflex+4x4&variant=quad-reflex-4&speed=1.2&size=4&color=%2338BDF8&mode=classic&target=30\" title=\"Quad Reflex 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "hyper-aim-4",
+    "title": "Hyper Aim 4x4",
+    "category": "Arcade",
+    "description": "1.5x target speed across a 4x4 grid with decoys.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Hyper+Aim+4x4&variant=hyper-aim-4&speed=1.5&size=4&color=%23EF4444&mode=decoy&target=45\" title=\"Hyper Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "marathon-tap-60",
+    "title": "Marathon Tap 60s",
+    "category": "Arcade",
+    "description": "60-second endurance reflex challenge.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#A855F7",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Marathon+Tap+60s&variant=marathon-tap-60&speed=1.25&size=3&color=%23A855F7&mode=classic&target=60\" title=\"Marathon Tap 60s\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "sniper-grid-5",
+    "title": "Sniper Grid 5x5",
+    "category": "Arcade",
+    "description": "25-pad precision clicking arena.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#EA580C",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Sniper+Grid+5x5&variant=sniper-grid-5&speed=1.3&size=5&color=%23EA580C&mode=classic&target=30\" title=\"Sniper Grid 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "trap-field-4",
+    "title": "Trap Field 4x4",
+    "category": "Arcade",
+    "description": "Fast 4x4 board packed with decoy traps.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#F59E0B",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Trap+Field+4x4&variant=trap-field-4&speed=1.35&size=4&color=%23F59E0B&mode=decoy&target=30\" title=\"Trap Field 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "blitz-15s",
+    "title": "15-Second Blitz",
+    "category": "Arcade",
+    "description": "Ultra-short 15s burst click sprint.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=15-Second+Blitz&variant=blitz-15s&speed=1.55&size=3&color=%2338BDF8&mode=classic&target=15\" title=\"15-Second Blitz\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "precision-5x5",
+    "title": "Precision 5x5",
+    "category": "Arcade",
+    "description": "25 pads with decoys at steady tempo.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#10B981",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Precision+5x5&variant=precision-5x5&speed=1.15&size=5&color=%2310B981&mode=decoy&target=45\" title=\"Precision 5x5\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "turbo-tap-3",
+    "title": "Turbo Tap 3x3",
+    "category": "Arcade",
+    "description": "1.7x high-speed target strike.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#EF4444",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Turbo+Tap+3x3&variant=turbo-tap-3&speed=1.7&size=3&color=%23EF4444&mode=classic&target=30\" title=\"Turbo Tap 3x3\" allowfullscreen loading=\"lazy\"></iframe>"
+  },
+  {
+    "id": "zen-aim-4",
+    "title": "Warmup Aim 4x4",
+    "category": "Arcade",
+    "description": "Relaxed 0.85x pace for cursor warmup.",
+    "controls": "Click / Tap Targets",
+    "coverImage": "",
+    "accentColor": "#38BDF8",
+    "iframe": "<iframe src=\"/games/play.html?engine=whack&title=Warmup+Aim+4x4&variant=zen-aim-4&speed=0.85&size=4&color=%2338BDF8&mode=classic&target=45\" title=\"Warmup Aim 4x4\" allowfullscreen loading=\"lazy\"></iframe>"
+  }
+]

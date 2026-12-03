@@ -1,0 +1,8 @@
+{
+  "name": "Arcade Deck",
+  "description": "Unblocked HTML5 games library stored as JSON iframes with a built-in web browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
